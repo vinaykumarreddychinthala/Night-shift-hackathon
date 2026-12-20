@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { execSync, spawnSync } from "node:child_process";
 import { type SonarIssue } from "./scanner.js";
 
@@ -15,6 +17,20 @@ export class GatekeeperAgent {
     } catch {
       return "main";
     }
+  }
+
+  private getGhCommand(): string {
+    const candidates = [
+      "C:\\Program Files\\GitHub CLI\\gh.exe",
+      "C:\\Program Files (x86)\\GitHub CLI\\gh.exe",
+      path.join(process.env.LOCALAPPDATA || "", "Programs", "GitHub CLI", "gh.exe"),
+    ];
+    for (const candidate of candidates) {
+      if (candidate && fs.existsSync(candidate)) {
+        return candidate;
+      }
+    }
+    return "gh";
   }
 
   public verifyAndPublish(issue: SonarIssue, branchName: string): { success: boolean; prUrl?: string; error?: string } {
@@ -66,8 +82,9 @@ export class GatekeeperAgent {
         `- **Message:** ${issue.message}`,
       ].join("\n");
 
+      const ghBin = this.getGhCommand();
       const ghRes = spawnSync(
-        "gh",
+        ghBin,
         ["pr", "create", "--title", prTitle, "--body", prBody, "--base", baseBranch, "--head", branchName],
         { cwd: this.targetRepoPath, encoding: "utf-8" }
       );
