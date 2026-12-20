@@ -23,7 +23,7 @@ export class GatekeeperAgent {
 
     try {
       const uncommitted = execSync("git status --porcelain", { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
-      const aheadCount = parseInt(
+      const aheadCount = Number.parseInt(
         execSync(`git rev-list --count ${baseBranch}..HEAD`, { cwd: this.targetRepoPath, encoding: "utf-8" }).trim(),
         10
       );

@@ -85,8 +85,8 @@ class NightCrewOrchestrator {
     const state = this.loadCheckpoint();
     this.log("Orchestrator", `Checkpoint loaded. Restarts count: ${state.restarts}`);
 
-    const cycleDelayMs = parseInt(process.env.CYCLE_DELAY_MS || "60000", 10);
-    const maxIssuesPerRun = parseInt(process.env.MAX_ISSUES_PER_RUN || "10", 10);
+    const cycleDelayMs = Number.parseInt(process.env.CYCLE_DELAY_MS || "60000", 10);
+    const maxIssuesPerRun = Number.parseInt(process.env.MAX_ISSUES_PER_RUN || "10", 10);
 
     let issuesProcessedCount = 0;
 

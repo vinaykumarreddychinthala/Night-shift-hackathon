@@ -46,7 +46,7 @@ export class FixerAgent {
         fileContext = lines.slice(start, end).join("\n");
       }
 
-      const promptText = `Fix SonarQube issue ${issue.key} (${issue.type}): ${issue.message} in file ${relativeFile} around line ${issue.line || 1}.\nContext snippet:\n${fileContext}\nInstructions: Make a clean, minimal code modification in ${relativeFile} fixing only this specific issue without changing unrelated behavior. Do NOT run npm scripts, eslint, git commit, or git push—only edit the file directly.`;
+      const promptText = `Fix SonarQube issue ${issue.key} (${issue.type}): ${issue.message} in file ${relativeFile} around line ${issue.line || 1}.\nContext snippet:\n${fileContext}\nInstructions: Make a clean, minimal code modification in ${relativeFile} fixing only this specific issue without changing unrelated behavior. Do NOT run npm scripts, eslint, git commit, or git pushâ€”only edit the file directly.`;
 
       console.log(`[FixerAgent] Invoking Tirion for issue ${issue.key}...`);
       const result = spawnSync(
@@ -60,7 +60,7 @@ export class FixerAgent {
       }
 
       const postDiff = execSync("git status --porcelain", { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
-      const aheadCount = parseInt(
+      const aheadCount = Number.parseInt(
         execSync(`git rev-list --count ${baseBranch}..HEAD`, { cwd: this.targetRepoPath, encoding: "utf-8" }).trim(),
         10
       );
