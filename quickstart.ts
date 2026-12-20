@@ -18,7 +18,7 @@ for (const skill of scaffoldSkills) {
 const runtime = new OmegaRuntime({ providers, tools, skills });
 
 const output = await runtime.run(agent, {
-  input: "hello from my-night-shift",
+  input: "Please add 40 and 2",
   sessionId: "init-session",
   userId: "local-user",
   workspaceId: "local-workspace"

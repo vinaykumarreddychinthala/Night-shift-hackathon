@@ -8,6 +8,7 @@
     "text"
   ],
   "tools": [
+    "add",
     "approval_request",
     "search_docs",
     "create_ticket"
