@@ -9,11 +9,12 @@ export interface SafeExecResult {
   error?: Error;
 }
 
+export type AllowedBinary = "git" | "npm" | "gh" | "tirion" | "node";
+
 function findExecutable(names: string[]): string {
   const isWin = process.platform === "win32";
   const extensions = isWin ? [".cmd", ".bat", ".exe", ".ps1", ""] : [""];
 
-  // Common locations
   const extraDirs: string[] = [];
   if (isWin) {
     const programFiles = process.env.ProgramFiles || "C:\\Program Files";
@@ -52,21 +53,20 @@ function findExecutable(names: string[]): string {
     }
   }
 
-  // Fallback to name if not found in specific dirs, but will fail check below
   return names[0];
 }
 
-const resolvedBinaries: Record<string, string> = {
+const resolvedBinaries: Record<AllowedBinary, string> = {
   git: findExecutable(["git"]),
   npm: findExecutable(["npm", "npm.cmd"]),
   gh: findExecutable(["gh", "gh.exe"]),
   tirion: findExecutable(["tirion", "tirion.cmd"]),
+  node: findExecutable(["node", "node.exe"]),
 };
 
-export function getSafeBin(name: "git" | "npm" | "gh" | "tirion"): string {
+export function getSafeBin(name: AllowedBinary): string {
   const bin = resolvedBinaries[name] || findExecutable([name]);
   if (!path.isAbsolute(bin) || !fs.existsSync(bin)) {
-    // If not absolute or missing, try standard fallback locations
     const found = findExecutable([name]);
     if (path.isAbsolute(found) && fs.existsSync(found)) {
       resolvedBinaries[name] = found;
@@ -81,7 +81,7 @@ function buildSafeEnv(): NodeJS.ProcessEnv {
   const isWin = process.platform === "win32";
   const parentDirs = new Set<string>();
 
-  for (const binKey of Object.keys(resolvedBinaries) as Array<keyof typeof resolvedBinaries>) {
+  for (const binKey of Object.keys(resolvedBinaries) as AllowedBinary[]) {
     try {
       const p = getSafeBin(binKey);
       parentDirs.add(path.dirname(p));
@@ -104,27 +104,62 @@ function buildSafeEnv(): NodeJS.ProcessEnv {
     PATH: newPath,
   };
 
-  if (isWin && process.env.SystemRoot) {
-    cleanEnv.SystemRoot = process.env.SystemRoot;
-  }
-  if (isWin && process.env.USERPROFILE) {
-    cleanEnv.USERPROFILE = process.env.USERPROFILE;
-  }
-  if (isWin && process.env.LOCALAPPDATA) {
-    cleanEnv.LOCALAPPDATA = process.env.LOCALAPPDATA;
+  const preservedKeys = [
+    "GH_TOKEN",
+    "GITHUB_TOKEN",
+    "USERPROFILE",
+    "HOME",
+    "APPDATA",
+    "LOCALAPPDATA",
+    "SystemRoot",
+    "TEMP",
+    "TMP",
+    "SONAR_TOKEN",
+    "SONAR_ORG",
+    "SONAR_PROJECT_KEY",
+    "TARGET_REPO_PATH",
+  ];
+
+  for (const key of preservedKeys) {
+    if (process.env[key] !== undefined) {
+      cleanEnv[key] = process.env[key];
+    }
   }
 
   return cleanEnv;
 }
 
+function prepareExecutionCommand(
+  binName: AllowedBinary,
+  args: string[]
+): { executable: string; finalArgs: string[]; useShell: boolean } {
+  const bin = getSafeBin(binName);
+  const isWin = process.platform === "win32";
+  const ext = path.extname(bin).toLowerCase();
+  const isCmdOrBat = isWin && (ext === ".cmd" || ext === ".bat");
+
+  if (isCmdOrBat) {
+    const comSpec = process.env.ComSpec || "C:\\Windows\\System32\\cmd.exe";
+    return {
+      executable: comSpec,
+      finalArgs: ["/d", "/s", "/c", bin, ...args],
+      useShell: false,
+    };
+  }
+
+  return {
+    executable: bin,
+    finalArgs: args,
+    useShell: false,
+  };
+}
+
 export function safeExec(
-  binName: "git" | "npm" | "gh" | "tirion",
+  binName: AllowedBinary,
   args: string[],
   options: { cwd?: string; encoding?: BufferEncoding; stdio?: any; ignoreErrors?: boolean } = {}
 ): string {
-  const bin = getSafeBin(binName);
-  const isWin = process.platform === "win32";
-  const useShell = isWin && (bin.endsWith(".cmd") || bin.endsWith(".bat") || bin.endsWith(".ps1"));
+  const { executable, finalArgs, useShell } = prepareExecutionCommand(binName, args);
 
   const execOptions: any = {
     cwd: options.cwd || process.cwd(),
@@ -132,11 +167,11 @@ export function safeExec(
     encoding: options.encoding || "utf-8",
     stdio: options.stdio || "pipe",
     shell: useShell,
+    windowsVerbatimArguments: false,
   };
 
   try {
-    // Pass args as discrete array elements for execFileSync
-    const res = execFileSync(bin, args, execOptions);
+    const res = execFileSync(executable, finalArgs, execOptions);
     return typeof res === "string" ? res : (res ? res.toString() : "");
   } catch (err: any) {
     if (options.ignoreErrors) {
@@ -147,13 +182,11 @@ export function safeExec(
 }
 
 export function safeSpawn(
-  binName: "git" | "npm" | "gh" | "tirion",
+  binName: AllowedBinary,
   args: string[],
   options: { cwd?: string; stdio?: any; encoding?: BufferEncoding } = {}
 ): SafeExecResult {
-  const bin = getSafeBin(binName);
-  const isWin = process.platform === "win32";
-  const useShell = isWin && (bin.endsWith(".cmd") || bin.endsWith(".bat") || bin.endsWith(".ps1"));
+  const { executable, finalArgs, useShell } = prepareExecutionCommand(binName, args);
 
   const spawnOptions: SpawnSyncOptions = {
     cwd: options.cwd || process.cwd(),
@@ -161,9 +194,10 @@ export function safeSpawn(
     stdio: options.stdio || "inherit",
     encoding: options.encoding || "utf-8",
     shell: useShell,
+    windowsVerbatimArguments: false,
   };
 
-  const res = spawnSync(bin, args, spawnOptions);
+  const res = spawnSync(executable, finalArgs, spawnOptions);
   return {
     status: res.status,
     stdout: typeof res.stdout === "string" ? res.stdout : (res.stdout ? res.stdout.toString() : ""),

@@ -32,6 +32,9 @@ export class FixerAgent {
         safeExec("git", ["reset", "--hard"], { cwd: this.targetRepoPath, stdio: "ignore" });
       }
 
+      // Cleanup any leftover local branch with the same name before creating it
+      safeExec("git", ["branch", "-D", branchName], { cwd: this.targetRepoPath, stdio: "ignore", ignoreErrors: true });
+
       safeExec("git", ["checkout", "-b", branchName], { cwd: this.targetRepoPath, stdio: "inherit" });
 
       let fileContext = "";
@@ -76,7 +79,7 @@ export class FixerAgent {
       try {
         safeExec("git", ["reset", "--hard"], { cwd: this.targetRepoPath, stdio: "ignore" });
         safeExec("git", ["checkout", baseBranch], { cwd: this.targetRepoPath, stdio: "ignore" });
-        safeExec("git", ["branch", "-D", branchName], { cwd: this.targetRepoPath, stdio: "ignore" });
+        safeExec("git", ["branch", "-D", branchName], { cwd: this.targetRepoPath, stdio: "ignore", ignoreErrors: true });
       } catch {}
       return { success: false, branchName, error: error.message };
     }

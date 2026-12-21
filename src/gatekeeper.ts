@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { safeExec, safeSpawn, getSafeBin } from "./safe-exec.js";
+import { safeExec, safeSpawn } from "./safe-exec.js";
 import { type SonarIssue } from "./scanner.js";
 
 export class GatekeeperAgent {
@@ -17,6 +17,18 @@ export class GatekeeperAgent {
     } catch {
       return "main";
     }
+  }
+
+  private detectRepositorySlug(): string {
+    try {
+      const remoteUrl = safeExec("git", ["remote", "get-url", "origin"], { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
+      // Handles https://github.com/owner/repo.git or git@github.com:owner/repo.git
+      const match = remoteUrl.match(/(?:github\.com[:/])([^/]+\/[^/.]+)(?:\.git)?$/i);
+      if (match && match[1]) {
+        return match[1];
+      }
+    } catch {}
+    return "";
   }
 
   public verifyAndPublish(issue: SonarIssue, branchName: string): { success: boolean; prUrl?: string; error?: string } {
@@ -66,11 +78,13 @@ export class GatekeeperAgent {
         `- **Message:** ${issue.message}`,
       ].join("\n");
 
-      const ghRes = safeSpawn(
-        "gh",
-        ["pr", "create", "--title", prTitle, "--body", prBody, "--base", baseBranch, "--head", branchName],
-        { cwd: this.targetRepoPath, encoding: "utf-8" }
-      );
+      const repoSlug = this.detectRepositorySlug();
+      const ghArgs = ["pr", "create", "--title", prTitle, "--body", prBody, "--base", baseBranch, "--head", branchName];
+      if (repoSlug) {
+        ghArgs.push("--repo", repoSlug);
+      }
+
+      const ghRes = safeSpawn("gh", ghArgs, { cwd: this.targetRepoPath, encoding: "utf-8" });
 
       if (ghRes.error) {
         throw ghRes.error;
@@ -90,7 +104,7 @@ export class GatekeeperAgent {
       try {
         safeExec("git", ["reset", "--hard"], { cwd: this.targetRepoPath, stdio: "ignore" });
         safeExec("git", ["checkout", baseBranch], { cwd: this.targetRepoPath, stdio: "ignore" });
-        safeExec("git", ["branch", "-D", branchName], { cwd: this.targetRepoPath, stdio: "ignore" });
+        safeExec("git", ["branch", "-D", branchName], { cwd: this.targetRepoPath, stdio: "ignore", ignoreErrors: true });
       } catch {}
       return { success: false, error: error.message };
     }

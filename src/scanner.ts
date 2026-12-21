@@ -40,28 +40,39 @@ export class ScannerAgent {
       return [];
     }
 
-    const url = `https://sonarcloud.io/api/issues/search?componentKeys=${encodeURIComponent(
-      this.projectKey
-    )}&types=CODE_SMELL,BUG&severities=MINOR,MAJOR&statuses=OPEN&ps=20`;
+    const allIssues: SonarIssue[] = [];
+    const maxPages = 20;
+    const pageSize = 100;
 
     try {
-      const response = await fetch(url, {
-        headers: {
-          Authorization: `Bearer ${this.sonarToken}`,
-          Accept: "application/json",
-        },
-      });
+      for (let page = 1; page <= maxPages; page++) {
+        const url = `https://sonarcloud.io/api/issues/search?componentKeys=${encodeURIComponent(
+          this.projectKey
+        )}&types=CODE_SMELL,BUG&severities=MINOR,MAJOR&statuses=OPEN&ps=${pageSize}&p=${page}`;
 
-      if (!response.ok) {
-        throw new Error(`SonarQube API error: ${response.status} ${response.statusText}`);
+        const response = await fetch(url, {
+          headers: {
+            Authorization: `Bearer ${this.sonarToken}`,
+            Accept: "application/json",
+          },
+        });
+
+        if (!response.ok) {
+          throw new Error(`SonarQube API error: ${response.status} ${response.statusText}`);
+        }
+
+        const data = (await response.json()) as { issues?: SonarIssue[]; paging?: { total?: number; page?: number; pageSize?: number } };
+        const pageIssues = data.issues || [];
+        allIssues.push(...pageIssues);
+
+        if (pageIssues.length < pageSize) {
+          break;
+        }
       }
-
-      const data = (await response.json()) as { issues?: SonarIssue[] };
-      const rawIssues = data.issues || [];
 
       // Filter out already processed issues
       const processedKeys = this.loadProcessedIssueKeys();
-      const freshIssues = rawIssues.filter((issue) => !processedKeys.has(issue.key));
+      const freshIssues = allIssues.filter((issue) => !processedKeys.has(issue.key));
 
       return freshIssues;
     } catch (error) {
