@@ -22,7 +22,6 @@ export class GatekeeperAgent {
   private detectRepositorySlug(): string {
     try {
       const remoteUrl = safeExec("git", ["remote", "get-url", "origin"], { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
-      // Handles https://github.com/owner/repo.git or git@github.com:owner/repo.git
       const match = remoteUrl.match(/(?:github\.com[:/])([^/]+\/[^/.]+)(?:\.git)?$/i);
       if (match && match[1]) {
         return match[1];
@@ -93,7 +92,10 @@ export class GatekeeperAgent {
         throw new Error(`gh pr create failed: ${ghRes.stderr || ghRes.stdout}`);
       }
 
-      const prUrl = (ghRes.stdout || "").trim();
+      const combinedOutput = (ghRes.stdout || "") + "\n" + (ghRes.stderr || "");
+      const prUrlMatch = combinedOutput.match(/https:\/\/github\.com\/[^\s]+\/pull\/\d+/);
+      const prUrl = prUrlMatch ? prUrlMatch[0].trim() : (ghRes.stdout || "").trim();
+
       console.log(`[GatekeeperAgent] PR created successfully: ${prUrl}`);
 
       safeExec("git", ["checkout", baseBranch], { cwd: this.targetRepoPath, stdio: "ignore" });

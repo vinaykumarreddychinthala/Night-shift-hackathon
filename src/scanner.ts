@@ -48,7 +48,7 @@ export class ScannerAgent {
       for (let page = 1; page <= maxPages; page++) {
         const url = `https://sonarcloud.io/api/issues/search?componentKeys=${encodeURIComponent(
           this.projectKey
-        )}&types=CODE_SMELL,BUG&severities=MINOR,MAJOR&statuses=OPEN&ps=${pageSize}&p=${page}`;
+        )}&types=CODE_SMELL,BUG,VULNERABILITY&severities=INFO,MINOR,MAJOR,CRITICAL,BLOCKER&statuses=OPEN&ps=${pageSize}&p=${page}`;
 
         const response = await fetch(url, {
           headers: {
