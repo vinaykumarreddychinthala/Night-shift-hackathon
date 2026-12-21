@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { execSync, spawnSync } from "node:child_process";
+import { safeExec, safeSpawn } from "./safe-exec.js";
 import { type SonarIssue } from "./scanner.js";
 
 export class FixerAgent {
@@ -12,7 +12,7 @@ export class FixerAgent {
 
   private getBaseBranch(): string {
     try {
-      execSync("git rev-parse --verify master", { cwd: this.targetRepoPath, stdio: "ignore" });
+      safeExec("git", ["rev-parse", "--verify", "master"], { cwd: this.targetRepoPath, stdio: "ignore", ignoreErrors: false });
       return "master";
     } catch {
       return "main";
@@ -25,14 +25,14 @@ export class FixerAgent {
     console.log(`[FixerAgent] Starting fix for issue ${issue.key} on branch ${branchName} (base: ${baseBranch})`);
 
     try {
-      execSync(`git checkout ${baseBranch}`, { cwd: this.targetRepoPath, stdio: "ignore" });
-      const status = execSync("git status --porcelain", { cwd: this.targetRepoPath, encoding: "utf-8" });
+      safeExec("git", ["checkout", baseBranch], { cwd: this.targetRepoPath, stdio: "ignore" });
+      const status = safeExec("git", ["status", "--porcelain"], { cwd: this.targetRepoPath, encoding: "utf-8" });
       if (status.trim() !== "") {
         console.warn("[FixerAgent] Working tree has uncommitted changes. Resetting...");
-        execSync("git reset --hard", { cwd: this.targetRepoPath, stdio: "ignore" });
+        safeExec("git", ["reset", "--hard"], { cwd: this.targetRepoPath, stdio: "ignore" });
       }
 
-      execSync(`git checkout -b ${branchName}`, { cwd: this.targetRepoPath, stdio: "inherit" });
+      safeExec("git", ["checkout", "-b", branchName], { cwd: this.targetRepoPath, stdio: "inherit" });
 
       let fileContext = "";
       const relativeFile = issue.component.replace(/^[^:]+:/, "");
@@ -46,10 +46,10 @@ export class FixerAgent {
         fileContext = lines.slice(start, end).join("\n");
       }
 
-      const promptText = `Fix SonarQube issue ${issue.key} (${issue.type}): ${issue.message} in file ${relativeFile} around line ${issue.line || 1}.\nContext snippet:\n${fileContext}\nInstructions: Make a clean, minimal code modification in ${relativeFile} fixing only this specific issue without changing unrelated behavior. Do NOT run npm scripts, eslint, git commit, or git pushâ€”only edit the file directly.`;
+      const promptText = `Fix SonarQube issue ${issue.key} (${issue.type}): ${issue.message} in file ${relativeFile} around line ${issue.line || 1}.\nContext snippet:\n${fileContext}\nInstructions: Make a clean, minimal code modification in ${relativeFile} fixing only this specific issue without changing unrelated behavior. Do NOT run npm scripts, eslint, git commit, or git push—only edit the file directly.`;
 
       console.log(`[FixerAgent] Invoking Tirion for issue ${issue.key}...`);
-      const result = spawnSync(
+      const result = safeSpawn(
         "tirion",
         ["--access", "workspace", "--prompt-permission-mode", "auto-approve-ask", "--prompt", promptText],
         { cwd: this.targetRepoPath, stdio: "inherit" }
@@ -58,24 +58,25 @@ export class FixerAgent {
       if (result.error) {
         throw result.error;
       }
+      if (result.status !== 0 && result.status !== null) {
+        throw new Error(`Tirion exited with non-zero status ${result.status}`);
+      }
 
-      const postDiff = execSync("git status --porcelain", { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
-      const aheadCount = Number.parseInt(
-        execSync(`git rev-list --count ${baseBranch}..HEAD`, { cwd: this.targetRepoPath, encoding: "utf-8" }).trim(),
-        10
-      );
+      const postDiff = safeExec("git", ["status", "--porcelain"], { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
+      const aheadStr = safeExec("git", ["rev-list", "--count", `${baseBranch}..HEAD`], { cwd: this.targetRepoPath, encoding: "utf-8" }).trim();
+      const aheadCount = Number.parseInt(aheadStr || "0", 10);
 
       if (!postDiff && aheadCount === 0) {
-        throw new Error(`Tirion exited with code ${result.status} without modifying any files.`);
+        throw new Error(`Tirion exited without modifying any files.`);
       }
 
       return { success: true, branchName };
     } catch (error: any) {
       console.error(`[FixerAgent] Failed to fix issue ${issue.key}:`, error.message);
       try {
-        execSync("git reset --hard", { cwd: this.targetRepoPath, stdio: "ignore" });
-        execSync(`git checkout ${baseBranch}`, { cwd: this.targetRepoPath, stdio: "ignore" });
-        execSync(`git branch -D ${branchName}`, { cwd: this.targetRepoPath, stdio: "ignore" });
+        safeExec("git", ["reset", "--hard"], { cwd: this.targetRepoPath, stdio: "ignore" });
+        safeExec("git", ["checkout", baseBranch], { cwd: this.targetRepoPath, stdio: "ignore" });
+        safeExec("git", ["branch", "-D", branchName], { cwd: this.targetRepoPath, stdio: "ignore" });
       } catch {}
       return { success: false, branchName, error: error.message };
     }
