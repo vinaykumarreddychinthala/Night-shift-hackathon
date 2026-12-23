@@ -1,5 +1,5 @@
 {
-  "restarts": 3,
+  "restarts": 6,
   "prsOpened": [
     {
       "issueKey": "AaKPQV9ld-j9UU8pALtQ",
@@ -889,6 +889,1161 @@
       "title": "Fix SonarQube AaKPQVrcd-j9UU8pALo- - typescript:S9383",
       "priorityScore": 100,
       "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Kd-j9UU8pALp4",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/214",
+      "title": "Fix SonarQube AaKPQV0Kd-j9UU8pALp4 - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyrd-j9UU8pALpo",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/215",
+      "title": "Fix SonarQube AaKPQVyrd-j9UU8pALpo - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVxld-j9UU8pALpN",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/216",
+      "title": "Fix SonarQube AaKPQVxld-j9UU8pALpN - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Gd-j9UU8pALp0",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/217",
+      "title": "Fix SonarQube AaKPQV0Gd-j9UU8pALp0 - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVx0d-j9UU8pALpT",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/218",
+      "title": "Fix SonarQube AaKPQVx0d-j9UU8pALpT - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV8Kd-j9UU8pALsn",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/219",
+      "title": "Fix SonarQube AaKPQV8Kd-j9UU8pALsn - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyod-j9UU8pALph",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/8",
+      "title": "Fix SonarQube AaKPQVyod-j9UU8pALph - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyod-j9UU8pALpi",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/9",
+      "title": "Fix SonarQube AaKPQVyod-j9UU8pALpi - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyxd-j9UU8pALpt",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/10",
+      "title": "Fix SonarQube AaKPQVyxd-j9UU8pALpt - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV8Kd-j9UU8pALso",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/11",
+      "title": "Fix SonarQube AaKPQV8Kd-j9UU8pALso - typescript:S6638",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyud-j9UU8pALpq",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/13",
+      "title": "Fix SonarQube AaKPQVyud-j9UU8pALpq - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVuyd-j9UU8pALpC",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/14",
+      "title": "Fix SonarQube AaKPQVuyd-j9UU8pALpC - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Pd-j9UU8pALtk",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/21",
+      "title": "Fix SonarQube AaKPQV-Pd-j9UU8pALtk - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Nd-j9UU8pALtf",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/22",
+      "title": "Fix SonarQube AaKPQV-Nd-j9UU8pALtf - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Kd-j9UU8pALp7",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/23",
+      "title": "Fix SonarQube AaKPQV0Kd-j9UU8pALp7 - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Ed-j9UU8pALpz",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/220",
+      "title": "Fix SonarQube AaKPQV0Ed-j9UU8pALpz - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVuZd-j9UU8pALpA",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/26",
+      "title": "Fix SonarQube AaKPQVuZd-j9UU8pALpA - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyId-j9UU8pALpX",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/29",
+      "title": "Fix SonarQube AaKPQVyId-j9UU8pALpX - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyId-j9UU8pALpY",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/30",
+      "title": "Fix SonarQube AaKPQVyId-j9UU8pALpY - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyId-j9UU8pALpZ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/31",
+      "title": "Fix SonarQube AaKPQVyId-j9UU8pALpZ - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyId-j9UU8pALpa",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/32",
+      "title": "Fix SonarQube AaKPQVyId-j9UU8pALpa - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVwud-j9UU8pALpJ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/33",
+      "title": "Fix SonarQube AaKPQVwud-j9UU8pALpJ - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVwud-j9UU8pALpK",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/34",
+      "title": "Fix SonarQube AaKPQVwud-j9UU8pALpK - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVwud-j9UU8pALpL",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/35",
+      "title": "Fix SonarQube AaKPQVwud-j9UU8pALpL - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Nd-j9UU8pALtd",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/39",
+      "title": "Fix SonarQube AaKPQV-Nd-j9UU8pALtd - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Fd-j9UU8pALtX",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/40",
+      "title": "Fix SonarQube AaKPQV-Fd-j9UU8pALtX - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Pd-j9UU8pALtj",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/41",
+      "title": "Fix SonarQube AaKPQV-Pd-j9UU8pALtj - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Hd-j9UU8pALtZ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/42",
+      "title": "Fix SonarQube AaKPQV-Hd-j9UU8pALtZ - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Hd-j9UU8pALta",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/43",
+      "title": "Fix SonarQube AaKPQV-Hd-j9UU8pALta - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALtl",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/44",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALtl - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALtm",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/45",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALtm - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALtn",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/46",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALtn - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALtq",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/47",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALtq - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALtr",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/48",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALtr - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyud-j9UU8pALpp",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/51",
+      "title": "Fix SonarQube AaKPQVyud-j9UU8pALpp - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3Vd-j9UU8pALqP",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/52",
+      "title": "Fix SonarQube AaKPQV3Vd-j9UU8pALqP - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3bd-j9UU8pALqV",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/53",
+      "title": "Fix SonarQube AaKPQV3bd-j9UU8pALqV - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3bd-j9UU8pALqU",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/54",
+      "title": "Fix SonarQube AaKPQV3bd-j9UU8pALqU - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3hd-j9UU8pALqg",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/55",
+      "title": "Fix SonarQube AaKPQV3hd-j9UU8pALqg - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV2xd-j9UU8pALqI",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/56",
+      "title": "Fix SonarQube AaKPQV2xd-j9UU8pALqI - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3od-j9UU8pALqk",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/57",
+      "title": "Fix SonarQube AaKPQV3od-j9UU8pALqk - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3vd-j9UU8pALqr",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/58",
+      "title": "Fix SonarQube AaKPQV3vd-j9UU8pALqr - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3Xd-j9UU8pALqQ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/59",
+      "title": "Fix SonarQube AaKPQV3Xd-j9UU8pALqQ - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3fd-j9UU8pALqc",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/60",
+      "title": "Fix SonarQube AaKPQV3fd-j9UU8pALqc - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3td-j9UU8pALqn",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/61",
+      "title": "Fix SonarQube AaKPQV3td-j9UU8pALqn - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3xd-j9UU8pALqs",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/62",
+      "title": "Fix SonarQube AaKPQV3xd-j9UU8pALqs - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3nd-j9UU8pALqj",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/63",
+      "title": "Fix SonarQube AaKPQV3nd-j9UU8pALqj - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV1Rd-j9UU8pALp8",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/65",
+      "title": "Fix SonarQube AaKPQV1Rd-j9UU8pALp8 - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyxd-j9UU8pALpu",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/68",
+      "title": "Fix SonarQube AaKPQVyxd-j9UU8pALpu - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVxGd-j9UU8pALpM",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/76",
+      "title": "Fix SonarQube AaKPQVxGd-j9UU8pALpM - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVxvd-j9UU8pALpS",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/80",
+      "title": "Fix SonarQube AaKPQVxvd-j9UU8pALpS - Web:S5256",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV0Ad-j9UU8pALpy",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/81",
+      "title": "Fix SonarQube AaKPQV0Ad-j9UU8pALpy - Web:S5256",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVxvd-j9UU8pALpR",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/82",
+      "title": "Fix SonarQube AaKPQVxvd-j9UU8pALpR - Web:S5256",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVx-d-j9UU8pALpV",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/84",
+      "title": "Fix SonarQube AaKPQVx-d-j9UU8pALpV - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVx-d-j9UU8pALpW",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/85",
+      "title": "Fix SonarQube AaKPQVx-d-j9UU8pALpW - Web:InputWithoutLabelCheck",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV1md-j9UU8pALp9",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/89",
+      "title": "Fix SonarQube AaKPQV1md-j9UU8pALp9 - Web:S5254",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsg",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/109",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALsg - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV69d-j9UU8pALrm",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/110",
+      "title": "Fix SonarQube AaKPQV69d-j9UU8pALrm - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6fd-j9UU8pALrZ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/221",
+      "title": "Fix SonarQube AaKPQV6fd-j9UU8pALrZ - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5Cd-j9UU8pALrJ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/222",
+      "title": "Fix SonarQube AaKPQV5Cd-j9UU8pALrJ - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQVyqd-j9UU8pALpk",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/223",
+      "title": "Fix SonarQube AaKPQVyqd-j9UU8pALpk - typescript:S7652",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyqd-j9UU8pALpl",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/224",
+      "title": "Fix SonarQube AaKPQVyqd-j9UU8pALpl - typescript:S7652",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyqd-j9UU8pALpm",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/225",
+      "title": "Fix SonarQube AaKPQVyqd-j9UU8pALpm - typescript:S7652",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyqd-j9UU8pALpn",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/226",
+      "title": "Fix SonarQube AaKPQVyqd-j9UU8pALpn - typescript:S7652",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsN",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/227",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsN - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsI",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/228",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsI - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsJ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/229",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsJ - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsK",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/230",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsK - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsL",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/231",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsL - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsM",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/232",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsM - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALr5",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/233",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALr5 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALr0",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/234",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALr0 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrP",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/235",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrP - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6Gd-j9UU8pALrX",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/236",
+      "title": "Fix SonarQube AaKPQV6Gd-j9UU8pALrX - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV64d-j9UU8pALra",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/237",
+      "title": "Fix SonarQube AaKPQV64d-j9UU8pALra - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6_d-j9UU8pALrp",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/238",
+      "title": "Fix SonarQube AaKPQV6_d-j9UU8pALrp - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6_d-j9UU8pALrq",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/239",
+      "title": "Fix SonarQube AaKPQV6_d-j9UU8pALrq - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrM",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/240",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrM - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrN",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/241",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrN - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrO",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/242",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrO - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrQ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/243",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrQ - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrR",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/244",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrR - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrS",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/245",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrS - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV5td-j9UU8pALrT",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/246",
+      "title": "Fix SonarQube AaKPQV5td-j9UU8pALrT - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsF",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/247",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsF - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsG",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/248",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsG - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsH",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/249",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsH - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7yd-j9UU8pALsO",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/250",
+      "title": "Fix SonarQube AaKPQV7yd-j9UU8pALsO - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7td-j9UU8pALsA",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/251",
+      "title": "Fix SonarQube AaKPQV7td-j9UU8pALsA - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7td-j9UU8pALsB",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/252",
+      "title": "Fix SonarQube AaKPQV7td-j9UU8pALsB - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6ed-j9UU8pALrY",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/253",
+      "title": "Fix SonarQube AaKPQV6ed-j9UU8pALrY - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7zd-j9UU8pALsP",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/254",
+      "title": "Fix SonarQube AaKPQV7zd-j9UU8pALsP - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6-d-j9UU8pALro",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/255",
+      "title": "Fix SonarQube AaKPQV6-d-j9UU8pALro - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsZ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/256",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALsZ - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsa",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/257",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALsa - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsb",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/258",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALsb - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsc",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/259",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALsc - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsd",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/260",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALsd - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALse",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/261",
+      "title": "Fix SonarQube AaKPQV72d-j9UU8pALse - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV69d-j9UU8pALrk",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/262",
+      "title": "Fix SonarQube AaKPQV69d-j9UU8pALrk - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV69d-j9UU8pALrl",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/263",
+      "title": "Fix SonarQube AaKPQV69d-j9UU8pALrl - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrv",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/264",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALrv - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrw",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/265",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALrw - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALry",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/266",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALry - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrz",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/267",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALrz - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALr1",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/268",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALr1 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6-d-j9UU8pALrn",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/269",
+      "title": "Fix SonarQube AaKPQV6-d-j9UU8pALrn - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV68d-j9UU8pALrf",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/270",
+      "title": "Fix SonarQube AaKPQV68d-j9UU8pALrf - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV68d-j9UU8pALrg",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/271",
+      "title": "Fix SonarQube AaKPQV68d-j9UU8pALrg - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV68d-j9UU8pALrh",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/272",
+      "title": "Fix SonarQube AaKPQV68d-j9UU8pALrh - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV68d-j9UU8pALri",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/273",
+      "title": "Fix SonarQube AaKPQV68d-j9UU8pALri - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV68d-j9UU8pALrj",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/274",
+      "title": "Fix SonarQube AaKPQV68d-j9UU8pALrj - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV6Ed-j9UU8pALrU",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/275",
+      "title": "Fix SonarQube AaKPQV6Ed-j9UU8pALrU - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7rd-j9UU8pALr6",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/276",
+      "title": "Fix SonarQube AaKPQV7rd-j9UU8pALr6 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7rd-j9UU8pALr7",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/277",
+      "title": "Fix SonarQube AaKPQV7rd-j9UU8pALr7 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7rd-j9UU8pALr8",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/278",
+      "title": "Fix SonarQube AaKPQV7rd-j9UU8pALr8 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7rd-j9UU8pALr9",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/279",
+      "title": "Fix SonarQube AaKPQV7rd-j9UU8pALr9 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7rd-j9UU8pALr-",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/280",
+      "title": "Fix SonarQube AaKPQV7rd-j9UU8pALr- - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7ud-j9UU8pALsC",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/281",
+      "title": "Fix SonarQube AaKPQV7ud-j9UU8pALsC - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrr",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/282",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALrr - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrs",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/283",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALrs - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrt",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/284",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALrt - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALru",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/285",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALru - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALr2",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/286",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALr2 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALr3",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/287",
+      "title": "Fix SonarQube AaKPQV7Bd-j9UU8pALr3 - typescript:S2699",
+      "priorityScore": 85,
+      "priorityReason": "CODE_SMELL · BLOCKER · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQVuyd-j9UU8pALpB",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/288",
+      "title": "Fix SonarQube AaKPQVuyd-j9UU8pALpB - typescript:S7059",
+      "priorityScore": 75,
+      "priorityReason": "CODE_SMELL · CRITICAL · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV9Zd-j9UU8pALs5",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/289",
+      "title": "Fix SonarQube AaKPQV9Zd-j9UU8pALs5 - typescript:S6861",
+      "priorityScore": 75,
+      "priorityReason": "CODE_SMELL · CRITICAL · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV40d-j9UU8pALrF",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/290",
+      "title": "Fix SonarQube AaKPQV40d-j9UU8pALrF - typescript:S6861",
+      "priorityScore": 75,
+      "priorityReason": "CODE_SMELL · CRITICAL · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Kd-j9UU8pALp3",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/15",
+      "title": "Fix SonarQube AaKPQV0Kd-j9UU8pALp3 - Web:S6853",
+      "priorityScore": 60,
+      "priorityReason": "CODE_SMELL · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Kd-j9UU8pALp5",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/16",
+      "title": "Fix SonarQube AaKPQV0Kd-j9UU8pALp5 - Web:S6853",
+      "priorityScore": 60,
+      "priorityReason": "CODE_SMELL · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV0Kd-j9UU8pALp6",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/17",
+      "title": "Fix SonarQube AaKPQV0Kd-j9UU8pALp6 - Web:S6853",
+      "priorityScore": 60,
+      "priorityReason": "CODE_SMELL · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyNd-j9UU8pALpb",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/70",
+      "title": "Fix SonarQube AaKPQVyNd-j9UU8pALpb - Web:S6853",
+      "priorityScore": 60,
+      "priorityReason": "CODE_SMELL · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVyNd-j9UU8pALpc",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/83",
+      "title": "Fix SonarQube AaKPQVyNd-j9UU8pALpc - Web:S6853",
+      "priorityScore": 60,
+      "priorityReason": "CODE_SMELL · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV8Cd-j9UU8pALsk",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/291",
+      "title": "Fix SonarQube AaKPQV8Cd-j9UU8pALsk - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQV-Dd-j9UU8pALtW",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/292",
+      "title": "Fix SonarQube AaKPQV-Dd-j9UU8pALtW - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV8id-j9UU8pALsp",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/2",
+      "title": "Fix SonarQube AaKPQV8id-j9UU8pALsp - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQV8-d-j9UU8pALss",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/293",
+      "title": "Fix SonarQube AaKPQV8-d-j9UU8pALss - typescript:S7737",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV79d-j9UU8pALsi",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/294",
+      "title": "Fix SonarQube AaKPQV79d-j9UU8pALsi - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQV78d-j9UU8pALsh",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/295",
+      "title": "Fix SonarQube AaKPQV78d-j9UU8pALsh - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV2qd-j9UU8pALqC",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/12",
+      "title": "Fix SonarQube AaKPQV2qd-j9UU8pALqC - javascript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVted-j9UU8pALo_",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/18",
+      "title": "Fix SonarQube AaKPQVted-j9UU8pALo_ - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVzMd-j9UU8pALpv",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/19",
+      "title": "Fix SonarQube AaKPQVzMd-j9UU8pALpv - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQVwrd-j9UU8pALpI",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/20",
+      "title": "Fix SonarQube AaKPQVwrd-j9UU8pALpI - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV8Bd-j9UU8pALsj",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/24",
+      "title": "Fix SonarQube AaKPQV8Bd-j9UU8pALsj - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV5qd-j9UU8pALrL",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/25",
+      "title": "Fix SonarQube AaKPQV5qd-j9UU8pALrL - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQVvad-j9UU8pALpD",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/27",
+      "title": "Fix SonarQube AaKPQVvad-j9UU8pALpD - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVvad-j9UU8pALpE",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/28",
+      "title": "Fix SonarQube AaKPQVvad-j9UU8pALpE - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV8kd-j9UU8pALsq",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/36",
+      "title": "Fix SonarQube AaKPQV8kd-j9UU8pALsq - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQV8kd-j9UU8pALsr",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/37",
+      "title": "Fix SonarQube AaKPQV8kd-j9UU8pALsr - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQV8-d-j9UU8pALst",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/38",
+      "title": "Fix SonarQube AaKPQV8-d-j9UU8pALst - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALsy",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/49",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALsy - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV-Cd-j9UU8pALtV",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/50",
+      "title": "Fix SonarQube AaKPQV-Cd-j9UU8pALtV - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV2Od-j9UU8pALp_",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/296",
+      "title": "Fix SonarQube AaKPQV2Od-j9UU8pALp_ - typescript:S7737",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Ad-j9UU8pALtU",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/64",
+      "title": "Fix SonarQube AaKPQV-Ad-j9UU8pALtU - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV2Od-j9UU8pALqB",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/66",
+      "title": "Fix SonarQube AaKPQV2Od-j9UU8pALqB - typescript:S7737",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Jd-j9UU8pALtb",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/69",
+      "title": "Fix SonarQube AaKPQV-Jd-j9UU8pALtb - typescript:S8786",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MAJOR · Effort 20min"
+    },
+    {
+      "issueKey": "AaKPQVyPd-j9UU8pALpe",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/71",
+      "title": "Fix SonarQube AaKPQVyPd-j9UU8pALpe - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVyPd-j9UU8pALpg",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/74",
+      "title": "Fix SonarQube AaKPQVyPd-j9UU8pALpg - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVx7d-j9UU8pALpU",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/75",
+      "title": "Fix SonarQube AaKPQVx7d-j9UU8pALpU - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVxtd-j9UU8pALpQ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/77",
+      "title": "Fix SonarQube AaKPQVxtd-j9UU8pALpQ - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVxtd-j9UU8pALpP",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/78",
+      "title": "Fix SonarQube AaKPQVxtd-j9UU8pALpP - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQVz_d-j9UU8pALpx",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/79",
+      "title": "Fix SonarQube AaKPQVz_d-j9UU8pALpx - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV2Od-j9UU8pALqA",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/86",
+      "title": "Fix SonarQube AaKPQV2Od-j9UU8pALqA - typescript:S7737",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV_Fd-j9UU8pALtu",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/87",
+      "title": "Fix SonarQube AaKPQV_Fd-j9UU8pALtu - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
+    },
+    {
+      "issueKey": "AaKPQV_Fd-j9UU8pALtv",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/88",
+      "title": "Fix SonarQube AaKPQV_Fd-j9UU8pALtv - typescript:S7773",
+      "priorityScore": 45,
+      "priorityReason": "CODE_SMELL · MINOR · Quick win (2min)"
     }
   ],
   "failures": [
@@ -931,6 +2086,110 @@
     {
       "issueKey": "AaKPQV45d-j9UU8pALrH",
       "error": "File data/datacreator.ts exceeds 500 lines for direct fallback edit."
+    },
+    {
+      "issueKey": "AaKPQVyqd-j9UU8pALpj",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALrx",
+      "error": "Fallback provider truncated file (190 -> 28 lines)."
+    },
+    {
+      "issueKey": "AaKPQV7Bd-j9UU8pALr4",
+      "error": "Fallback provider truncated file (190 -> 28 lines)."
+    },
+    {
+      "issueKey": "AaKPQV7wd-j9UU8pALsD",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV7wd-j9UU8pALsE",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsQ",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsR",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsS",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsT",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsU",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsV",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV70d-j9UU8pALsW",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV65d-j9UU8pALrb",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV65d-j9UU8pALrc",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV6Gd-j9UU8pALrV",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV6Gd-j9UU8pALrW",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV66d-j9UU8pALrd",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV66d-j9UU8pALre",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV7rd-j9UU8pALr_",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsf",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsX",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV72d-j9UU8pALsY",
+      "error": "Fallback provider returned no file changes."
+    },
+    {
+      "issueKey": "AaKPQV_dd-j9UU8pALt7",
+      "error": "File server.ts exceeds 500 lines for direct fallback edit."
+    },
+    {
+      "issueKey": "AaKPQV_dd-j9UU8pALt6",
+      "error": "File server.ts exceeds 500 lines for direct fallback edit."
+    },
+    {
+      "issueKey": "AaKPQVyPd-j9UU8pALpd",
+      "error": "Fallback provider truncated file (300 -> 162 lines)."
+    },
+    {
+      "issueKey": "AaKPQVyPd-j9UU8pALpf",
+      "error": "Fallback provider truncated file (300 -> 145 lines)."
     }
   ],
   "totalScanned": 328,
