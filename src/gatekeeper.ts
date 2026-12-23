@@ -30,6 +30,25 @@ export class GatekeeperAgent {
     return "";
   }
 
+  private fetchPrUrlFallback(branchName: string, repoSlug: string): string {
+    try {
+      const viewArgs = ["pr", "view", branchName, "--json", "url", "-q", ".url"];
+      if (repoSlug) {
+        viewArgs.push("--repo", repoSlug);
+      }
+      const res = safeSpawn("gh", viewArgs, {
+        cwd: this.targetRepoPath,
+        stdio: "pipe",
+        encoding: "utf-8",
+      });
+      const url = (res.stdout || "").trim();
+      if (url.startsWith("https://github.com/")) {
+        return url;
+      }
+    } catch {}
+    return "";
+  }
+
   public verifyAndPublish(issue: SonarIssue, branchName: string): { success: boolean; prUrl?: string; error?: string } {
     const baseBranch = this.getBaseBranch();
     console.log(`[GatekeeperAgent] Verifying changes for branch ${branchName} against ${baseBranch}...`);
@@ -62,8 +81,21 @@ export class GatekeeperAgent {
         }
       }
 
+      const repoSlug = this.detectRepositorySlug();
+      const existingPrUrl = this.fetchPrUrlFallback(branchName, repoSlug);
+      if (existingPrUrl) {
+        console.log(`[GatekeeperAgent] PR already exists for ${branchName}: ${existingPrUrl}`);
+        safeExec("git", ["checkout", baseBranch], { cwd: this.targetRepoPath, stdio: "ignore" });
+        return { success: true, prUrl: existingPrUrl };
+      }
+
       console.log(`[GatekeeperAgent] Pushing branch ${branchName} to origin...`);
-      safeExec("git", ["push", "-u", "origin", branchName], { cwd: this.targetRepoPath, stdio: "inherit" });
+      try {
+        safeExec("git", ["push", "-u", "origin", branchName], { cwd: this.targetRepoPath, stdio: "inherit" });
+      } catch {
+        console.warn(`[GatekeeperAgent] Standard push rejected for ${branchName}; retrying with --force-with-lease...`);
+        safeExec("git", ["push", "--force-with-lease", "-u", "origin", branchName], { cwd: this.targetRepoPath, stdio: "inherit" });
+      }
 
       console.log(`[GatekeeperAgent] Creating GitHub Pull Request against ${baseBranch}...`);
       const prTitle = `NightShift: Fix SonarQube ${issue.key} (${issue.rule})`;
@@ -77,24 +109,42 @@ export class GatekeeperAgent {
         `- **Message:** ${issue.message}`,
       ].join("\n");
 
-      const repoSlug = this.detectRepositorySlug();
       const ghArgs = ["pr", "create", "--title", prTitle, "--body", prBody, "--base", baseBranch, "--head", branchName];
       if (repoSlug) {
         ghArgs.push("--repo", repoSlug);
       }
 
-      const ghRes = safeSpawn("gh", ghArgs, { cwd: this.targetRepoPath, encoding: "utf-8" });
+      const ghRes = safeSpawn("gh", ghArgs, {
+        cwd: this.targetRepoPath,
+        stdio: "pipe",
+        encoding: "utf-8",
+      });
+
+      if (ghRes.stdout) {
+        process.stdout.write(ghRes.stdout);
+      }
+      if (ghRes.stderr) {
+        process.stderr.write(ghRes.stderr);
+      }
 
       if (ghRes.error) {
         throw ghRes.error;
       }
       if (ghRes.status !== 0) {
-        throw new Error(`gh pr create failed: ${ghRes.stderr || ghRes.stdout}`);
+        throw new Error(`gh pr create failed: ${(ghRes.stderr || ghRes.stdout || "").trim()}`);
       }
 
-      const combinedOutput = (ghRes.stdout || "") + "\n" + (ghRes.stderr || "");
+      const combinedOutput = `${ghRes.stdout || ""}\n${ghRes.stderr || ""}`;
       const prUrlMatch = combinedOutput.match(/https:\/\/github\.com\/[^\s]+\/pull\/\d+/);
-      const prUrl = prUrlMatch ? prUrlMatch[0].trim() : (ghRes.stdout || "").trim();
+      let prUrl = prUrlMatch ? prUrlMatch[0].trim() : "";
+
+      if (!prUrl) {
+        prUrl = this.fetchPrUrlFallback(branchName, repoSlug);
+      }
+
+      if (!prUrl) {
+        throw new Error("PR was created but its URL could not be captured from gh output.");
+      }
 
       console.log(`[GatekeeperAgent] PR created successfully: ${prUrl}`);
 

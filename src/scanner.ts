@@ -13,6 +13,58 @@ export interface SonarIssue {
   line?: number;
   message: string;
   type: string;
+  effort?: string;
+  priorityScore?: number;
+  priorityReason?: string;
+}
+
+const TYPE_WEIGHTS: Record<string, number> = {
+  VULNERABILITY: 100,
+  BUG: 60,
+  CODE_SMELL: 20,
+};
+
+const SEVERITY_WEIGHTS: Record<string, number> = {
+  BLOCKER: 50,
+  CRITICAL: 40,
+  MAJOR: 25,
+  MINOR: 10,
+  INFO: 5,
+};
+
+function parseEffortMinutes(effort?: string): number | undefined {
+  if (!effort) {
+    return undefined;
+  }
+  const dayMatch = effort.match(/(\d+)d/);
+  const hourMatch = effort.match(/(\d+)h/);
+  const minMatch = effort.match(/(\d+)min/);
+  const days = dayMatch ? Number.parseInt(dayMatch[1], 10) : 0;
+  const hours = hourMatch ? Number.parseInt(hourMatch[1], 10) : 0;
+  const mins = minMatch ? Number.parseInt(minMatch[1], 10) : 0;
+  const total = days * 8 * 60 + hours * 60 + mins;
+  return total > 0 ? total : undefined;
+}
+
+function scoreIssueDeterministically(issue: SonarIssue): SonarIssue {
+  const typeScore = TYPE_WEIGHTS[issue.type] ?? 0;
+  const severityScore = SEVERITY_WEIGHTS[issue.severity] ?? 0;
+  const effortMinutes = parseEffortMinutes(issue.effort);
+  const quickWinBonus = effortMinutes !== undefined && effortMinutes <= 15 ? 15 : 0;
+  const priorityScore = typeScore + severityScore + quickWinBonus;
+
+  const reasonParts = [issue.type, issue.severity];
+  if (quickWinBonus > 0 && issue.effort) {
+    reasonParts.push(`Quick win (${issue.effort})`);
+  } else if (issue.effort) {
+    reasonParts.push(`Effort ${issue.effort}`);
+  }
+
+  return {
+    ...issue,
+    priorityScore,
+    priorityReason: reasonParts.join(" · "),
+  };
 }
 
 export class ScannerAgent {
@@ -21,6 +73,8 @@ export class ScannerAgent {
   private projectKey: string;
   private stateDir: string;
   private processedIssuesPath: string;
+  private cachedBatchKey = "";
+  private cachedAiReasons = new Map<string, { rank: number; reason: string }>();
 
   constructor() {
     this.sonarToken = process.env.SONAR_TOKEN || "";
@@ -61,7 +115,10 @@ export class ScannerAgent {
           throw new Error(`SonarQube API error: ${response.status} ${response.statusText}`);
         }
 
-        const data = (await response.json()) as { issues?: SonarIssue[]; paging?: { total?: number; page?: number; pageSize?: number } };
+        const data = (await response.json()) as {
+          issues?: SonarIssue[];
+          paging?: { total?: number; page?: number; pageSize?: number };
+        };
         const pageIssues = data.issues || [];
         allIssues.push(...pageIssues);
 
@@ -70,15 +127,120 @@ export class ScannerAgent {
         }
       }
 
-      // Filter out already processed issues
       const processedKeys = this.loadProcessedIssueKeys();
-      const freshIssues = allIssues.filter((issue) => !processedKeys.has(issue.key));
+      const freshIssues = allIssues
+        .filter((issue) => !processedKeys.has(issue.key))
+        .map(scoreIssueDeterministically)
+        .sort((a, b) => (b.priorityScore ?? 0) - (a.priorityScore ?? 0));
 
-      return freshIssues;
+      return await this.applyAiBatchRerank(freshIssues);
     } catch (error) {
       console.error("[ScannerAgent] Error fetching issues from SonarQube Cloud:", error);
       return [];
     }
+  }
+
+  private async applyAiBatchRerank(issues: SonarIssue[]): Promise<SonarIssue[]> {
+    if (issues.length === 0) {
+      return issues;
+    }
+
+    const omegaModel = (process.env.OMEGA_MODEL || "echo").trim();
+    const apiKey = (process.env.OMEGA_MODEL_API_KEY || "").trim();
+    if (!omegaModel || omegaModel.toLowerCase() === "echo" || !apiKey) {
+      return issues;
+    }
+
+    const topSlice = issues.slice(0, 15);
+    const batchKey = topSlice.map((i) => i.key).join(",");
+
+    if (batchKey !== this.cachedBatchKey) {
+      this.cachedBatchKey = batchKey;
+      this.cachedAiReasons = await this.fetchAiRerank(topSlice, omegaModel, apiKey);
+    }
+
+    if (this.cachedAiReasons.size === 0) {
+      return issues;
+    }
+
+    const rerankedTop = topSlice
+      .map((issue) => {
+        const ai = this.cachedAiReasons.get(issue.key);
+        return ai ? { ...issue, priorityReason: ai.reason } : issue;
+      })
+      .sort((a, b) => {
+        const rankA = this.cachedAiReasons.get(a.key)?.rank ?? Number.MAX_SAFE_INTEGER;
+        const rankB = this.cachedAiReasons.get(b.key)?.rank ?? Number.MAX_SAFE_INTEGER;
+        return rankA - rankB;
+      });
+
+    return [...rerankedTop, ...issues.slice(15)];
+  }
+
+  private async fetchAiRerank(
+    topIssues: SonarIssue[],
+    model: string,
+    apiKey: string
+  ): Promise<Map<string, { rank: number; reason: string }>> {
+    const result = new Map<string, { rank: number; reason: string }>();
+    const baseUrl = (process.env.OMEGA_MODEL_BASE_URL || "https://api.openai.com/v1").replace(/\/+$/, "");
+
+    const compactIssues = topIssues.map((i) => ({
+      key: i.key,
+      type: i.type,
+      severity: i.severity,
+      rule: i.rule,
+      effort: i.effort || "unknown",
+      component: i.component.replace(/^[^:]+:/, ""),
+      message: i.message,
+      baseScore: i.priorityScore,
+    }));
+
+    try {
+      const response = await fetch(`${baseUrl}/chat/completions`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model,
+          temperature: 0.1,
+          messages: [
+            {
+              role: "system",
+              content:
+                "You triage SonarQube issues for an overnight autonomous PR agent. Order the given issues by real-world exploitability and surgical fix safety. Return ONLY a JSON array of objects: [{\"key\":\"...\",\"priorityReason\":\"short <=12 word reason\"}].",
+            },
+            { role: "user", content: JSON.stringify(compactIssues) },
+          ],
+        }),
+      });
+
+      if (!response.ok) {
+        return result;
+      }
+
+      const payload = (await response.json()) as {
+        choices?: { message?: { content?: string } }[];
+      };
+      const raw = payload.choices?.[0]?.message?.content || "";
+      const jsonMatch = raw.match(/\[[\s\S]*\]/);
+      if (!jsonMatch) {
+        return result;
+      }
+
+      const parsed = JSON.parse(jsonMatch[0]) as { key?: string; priorityReason?: string }[];
+      parsed.forEach((item, idx) => {
+        if (item.key && item.priorityReason) {
+          result.set(item.key, { rank: idx, reason: item.priorityReason.slice(0, 120) });
+        }
+      });
+    } catch {
+      // Automatic fallback to deterministic ranking
+    }
+
+    return result;
   }
 
   public loadProcessedIssueKeys(): Set<string> {

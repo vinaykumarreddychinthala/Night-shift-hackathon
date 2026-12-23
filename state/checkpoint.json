@@ -1,0 +1,938 @@
+{
+  "restarts": 3,
+  "prsOpened": [
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtQ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/113",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtQ - githubactions:S8482",
+      "priorityScore": 165,
+      "priorityReason": "VULNERABILITY · BLOCKER · Quick win (15min)"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALrE",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/105",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALrE - yaml:S6418",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Ud-j9UU8pALs4",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/108",
+      "title": "Fix SonarQube AaKPQV9Ud-j9UU8pALs4 - secrets:S6706",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Qd-j9UU8pALt3",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/114",
+      "title": "Fix SonarQube AaKPQV_Qd-j9UU8pALt3 - secrets:S6706",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV8Ed-j9UU8pALsm",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/115",
+      "title": "Fix SonarQube AaKPQV8Ed-j9UU8pALsm - tssecurity:S5334",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Md-j9UU8pALt0",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/116",
+      "title": "Fix SonarQube AaKPQV_Md-j9UU8pALt0 - tssecurity:S2083",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Md-j9UU8pALtz",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/117",
+      "title": "Fix SonarQube AaKPQV_Md-j9UU8pALtz - tssecurity:S2083",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVvdd-j9UU8pALpF",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/118",
+      "title": "Fix SonarQube AaKPQVvdd-j9UU8pALpF - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV-Nd-j9UU8pALtg",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/119",
+      "title": "Fix SonarQube AaKPQV-Nd-j9UU8pALtg - tssecurity:S5334",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV-Ud-j9UU8pALts",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/120",
+      "title": "Fix SonarQube AaKPQV-Ud-j9UU8pALts - tssecurity:S5334",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Hd-j9UU8pALtx",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/121",
+      "title": "Fix SonarQube AaKPQV_Hd-j9UU8pALtx - tssecurity:S5334",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVzPd-j9UU8pALpw",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/122",
+      "title": "Fix SonarQube AaKPQVzPd-j9UU8pALpw - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV0Id-j9UU8pALp1",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/123",
+      "title": "Fix SonarQube AaKPQV0Id-j9UU8pALp1 - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Jd-j9UU8pALty",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/124",
+      "title": "Fix SonarQube AaKPQV_Jd-j9UU8pALty - tssecurity:S5147",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9-d-j9UU8pALtT",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/125",
+      "title": "Fix SonarQube AaKPQV9-d-j9UU8pALtT - tssecurity:S5146",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALsw",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/126",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALsw - typescript:S6437",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALsu",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/127",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALsu - secrets:S6706",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV-Fd-j9UU8pALtY",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/128",
+      "title": "Fix SonarQube AaKPQV-Fd-j9UU8pALtY - tssecurity:S3649",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVyxd-j9UU8pALpr",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/129",
+      "title": "Fix SonarQube AaKPQVyxd-j9UU8pALpr - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVyxd-j9UU8pALps",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/130",
+      "title": "Fix SonarQube AaKPQVyxd-j9UU8pALps - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVwmd-j9UU8pALpH",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/131",
+      "title": "Fix SonarQube AaKPQVwmd-j9UU8pALpH - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVv6d-j9UU8pALpG",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/132",
+      "title": "Fix SonarQube AaKPQVv6d-j9UU8pALpG - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQVxpd-j9UU8pALpO",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/133",
+      "title": "Fix SonarQube AaKPQVxpd-j9UU8pALpO - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq5",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/134",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq5 - yaml:S6418",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV0Id-j9UU8pALp2",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/135",
+      "title": "Fix SonarQube AaKPQV0Id-j9UU8pALp2 - typescript:S6268",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV-Od-j9UU8pALti",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/136",
+      "title": "Fix SonarQube AaKPQV-Od-j9UU8pALti - tssecurity:S5334",
+      "priorityScore": 150,
+      "priorityReason": "VULNERABILITY · BLOCKER · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Xd-j9UU8pALt5",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/137",
+      "title": "Fix SonarQube AaKPQV_Xd-j9UU8pALt5 - javascript:S4790",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV8Ed-j9UU8pALsl",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/138",
+      "title": "Fix SonarQube AaKPQV8Ed-j9UU8pALsl - typescript:S1523",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV-Nd-j9UU8pALte",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/139",
+      "title": "Fix SonarQube AaKPQV-Nd-j9UU8pALte - typescript:S1523",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALsv",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/140",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALsv - typescript:S4790",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALsx",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/141",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALsx - typescript:S2245",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · MAJOR · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV_dd-j9UU8pALt9",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/142",
+      "title": "Fix SonarQube AaKPQV_dd-j9UU8pALt9 - typescript:S5693",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV_Gd-j9UU8pALtw",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/143",
+      "title": "Fix SonarQube AaKPQV_Gd-j9UU8pALtw - typescript:S1523",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Ed-j9UU8pALtt",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/144",
+      "title": "Fix SonarQube AaKPQV_Ed-j9UU8pALtt - typescript:S1523",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV45d-j9UU8pALrI",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/145",
+      "title": "Fix SonarQube AaKPQV45d-j9UU8pALrI - typescript:S2245",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · MAJOR · Quick win (10min)"
+    },
+    {
+      "issueKey": "AaKPQV-Od-j9UU8pALth",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/146",
+      "title": "Fix SonarQube AaKPQV-Od-j9UU8pALth - typescript:S1523",
+      "priorityScore": 140,
+      "priorityReason": "VULNERABILITY · CRITICAL · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtF",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/90",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtF - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtG",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/91",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtG - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtH",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/92",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtH - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtJ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/93",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtJ - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtK",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/94",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtK - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtP",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/95",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtP - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV98d-j9UU8pALtR",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/96",
+      "title": "Fix SonarQube AaKPQV98d-j9UU8pALtR - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV98d-j9UU8pALtS",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/97",
+      "title": "Fix SonarQube AaKPQV98d-j9UU8pALtS - githubactions:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQV9dd-j9UU8pALs6",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/98",
+      "title": "Fix SonarQube AaKPQV9dd-j9UU8pALs6 - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9dd-j9UU8pALs7",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/99",
+      "title": "Fix SonarQube AaKPQV9dd-j9UU8pALs7 - githubactions:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQV9gd-j9UU8pALtC",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/100",
+      "title": "Fix SonarQube AaKPQV9gd-j9UU8pALtC - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQWAOd-j9UU8pALt-",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/101",
+      "title": "Fix SonarQube AaKPQWAOd-j9UU8pALt- - docker:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQWAOd-j9UU8pALuB",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/102",
+      "title": "Fix SonarQube AaKPQWAOd-j9UU8pALuB - docker:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9hd-j9UU8pALtE",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/103",
+      "title": "Fix SonarQube AaKPQV9hd-j9UU8pALtE - githubactions:S6506",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALrD",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/104",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALrD - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Ud-j9UU8pALs2",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/106",
+      "title": "Fix SonarQube AaKPQV9Ud-j9UU8pALs2 - terraform:S6258",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Pd-j9UU8pALqM",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/111",
+      "title": "Fix SonarQube AaKPQV3Pd-j9UU8pALqM - terraform:S6258",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3jd-j9UU8pALqh",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/147",
+      "title": "Fix SonarQube AaKPQV3jd-j9UU8pALqh - terraform:S6258",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV2vd-j9UU8pALqD",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/148",
+      "title": "Fix SonarQube AaKPQV2vd-j9UU8pALqD - terraform:S6258",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV_Qd-j9UU8pALt1",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/149",
+      "title": "Fix SonarQube AaKPQV_Qd-j9UU8pALt1 - terraform:S6258",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtN",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/150",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtN - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtO",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/151",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtO - githubactions:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQV9gd-j9UU8pALtA",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/152",
+      "title": "Fix SonarQube AaKPQV9gd-j9UU8pALtA - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9gd-j9UU8pALtB",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/153",
+      "title": "Fix SonarQube AaKPQV9gd-j9UU8pALtB - githubactions:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQV_Xd-j9UU8pALt4",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/154",
+      "title": "Fix SonarQube AaKPQV_Xd-j9UU8pALt4 - javascript:S4036",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MINOR · Quick win (15min)"
+    },
+    {
+      "issueKey": "AaKPQWAOd-j9UU8pALt_",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/155",
+      "title": "Fix SonarQube AaKPQWAOd-j9UU8pALt_ - docker:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQWAOd-j9UU8pALuA",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/156",
+      "title": "Fix SonarQube AaKPQWAOd-j9UU8pALuA - docker:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ed-j9UU8pALs-",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/157",
+      "title": "Fix SonarQube AaKPQV9ed-j9UU8pALs- - githubactions:S7637",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ed-j9UU8pALs_",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/158",
+      "title": "Fix SonarQube AaKPQV9ed-j9UU8pALs_ - githubactions:S7637",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Ad-j9UU8pALqw",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/159",
+      "title": "Fix SonarQube AaKPQV4Ad-j9UU8pALqw - json:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALrC",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/160",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALrC - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9dd-j9UU8pALs8",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/161",
+      "title": "Fix SonarQube AaKPQV9dd-j9UU8pALs8 - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9dd-j9UU8pALs9",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/162",
+      "title": "Fix SonarQube AaKPQV9dd-j9UU8pALs9 - githubactions:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtI",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/163",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtI - githubactions:S7637",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9hd-j9UU8pALtD",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/164",
+      "title": "Fix SonarQube AaKPQV9hd-j9UU8pALtD - githubactions:S6506",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV-Jd-j9UU8pALtc",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/165",
+      "title": "Fix SonarQube AaKPQV-Jd-j9UU8pALtc - tssecurity:S5144",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALrA",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/166",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALrA - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQWAOd-j9UU8pALuC",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/167",
+      "title": "Fix SonarQube AaKPQWAOd-j9UU8pALuC - docker:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQWAOd-j9UU8pALuD",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/168",
+      "title": "Fix SonarQube AaKPQWAOd-j9UU8pALuD - docker:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtL",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/169",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtL - githubactions:S6505",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9ld-j9UU8pALtM",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/170",
+      "title": "Fix SonarQube AaKPQV9ld-j9UU8pALtM - githubactions:S8543",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 1h"
+    },
+    {
+      "issueKey": "AaKPQWAPd-j9UU8pALuE",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/171",
+      "title": "Fix SonarQube AaKPQWAPd-j9UU8pALuE - shell:S6506",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq1",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/172",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq1 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq_",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/173",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq_ - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq9",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/174",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq9 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq-",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/175",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq- - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq8",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/176",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq8 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV5Sd-j9UU8pALrK",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/177",
+      "title": "Fix SonarQube AaKPQV5Sd-j9UU8pALrK - docker:S6471",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MINOR · Quick win (15min)"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALqz",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/178",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALqz - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq7",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/179",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq7 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq6",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/180",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq6 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq4",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/181",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq4 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALqx",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/182",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALqx - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALqy",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/183",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALqy - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq3",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/184",
+      "title": "Fix SonarQube AaKPQV4Jd-j9UU8pALq3 - yaml:S2068",
+      "priorityScore": 125,
+      "priorityReason": "VULNERABILITY · MAJOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Ud-j9UU8pALs3",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/107",
+      "title": "Fix SonarQube AaKPQV9Ud-j9UU8pALs3 - terraform:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV2vd-j9UU8pALqE",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/185",
+      "title": "Fix SonarQube AaKPQV2vd-j9UU8pALqE - terraform:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALsz",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/186",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALsz - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALs0",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/187",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALs0 - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV9Sd-j9UU8pALs1",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/188",
+      "title": "Fix SonarQube AaKPQV9Sd-j9UU8pALs1 - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Yd-j9UU8pALqR",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/189",
+      "title": "Fix SonarQube AaKPQV3Yd-j9UU8pALqR - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Yd-j9UU8pALqS",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/190",
+      "title": "Fix SonarQube AaKPQV3Yd-j9UU8pALqS - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Yd-j9UU8pALqT",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/191",
+      "title": "Fix SonarQube AaKPQV3Yd-j9UU8pALqT - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3yd-j9UU8pALqt",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/191",
+      "title": "Fix SonarQube AaKPQV3yd-j9UU8pALqt - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3yd-j9UU8pALqu",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/192",
+      "title": "Fix SonarQube AaKPQV3yd-j9UU8pALqu - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3yd-j9UU8pALqv",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/193",
+      "title": "Fix SonarQube AaKPQV3yd-j9UU8pALqv - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV2xd-j9UU8pALqF",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/194",
+      "title": "Fix SonarQube AaKPQV2xd-j9UU8pALqF - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV2xd-j9UU8pALqG",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/195",
+      "title": "Fix SonarQube AaKPQV2xd-j9UU8pALqG - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV2xd-j9UU8pALqH",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/196",
+      "title": "Fix SonarQube AaKPQV2xd-j9UU8pALqH - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3dd-j9UU8pALqZ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/197",
+      "title": "Fix SonarQube AaKPQV3dd-j9UU8pALqZ - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3dd-j9UU8pALqa",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/198",
+      "title": "Fix SonarQube AaKPQV3dd-j9UU8pALqa - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3dd-j9UU8pALqb",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/199",
+      "title": "Fix SonarQube AaKPQV3dd-j9UU8pALqb - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Md-j9UU8pALqJ",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/200",
+      "title": "Fix SonarQube AaKPQV3Md-j9UU8pALqJ - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Md-j9UU8pALqK",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/201",
+      "title": "Fix SonarQube AaKPQV3Md-j9UU8pALqK - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Md-j9UU8pALqL",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/202",
+      "title": "Fix SonarQube AaKPQV3Md-j9UU8pALqL - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3gd-j9UU8pALqd",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/203",
+      "title": "Fix SonarQube AaKPQV3gd-j9UU8pALqd - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3gd-j9UU8pALqe",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/204",
+      "title": "Fix SonarQube AaKPQV3gd-j9UU8pALqe - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3gd-j9UU8pALqf",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/205",
+      "title": "Fix SonarQube AaKPQV3gd-j9UU8pALqf - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3ud-j9UU8pALqo",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/206",
+      "title": "Fix SonarQube AaKPQV3ud-j9UU8pALqo - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3ud-j9UU8pALqp",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/207",
+      "title": "Fix SonarQube AaKPQV3ud-j9UU8pALqp - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3ud-j9UU8pALqq",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/208",
+      "title": "Fix SonarQube AaKPQV3ud-j9UU8pALqq - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3cd-j9UU8pALqW",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/209",
+      "title": "Fix SonarQube AaKPQV3cd-j9UU8pALqW - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3cd-j9UU8pALqX",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/210",
+      "title": "Fix SonarQube AaKPQV3cd-j9UU8pALqX - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3cd-j9UU8pALqY",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/211",
+      "title": "Fix SonarQube AaKPQV3cd-j9UU8pALqY - typescript:S5332",
+      "priorityScore": 110,
+      "priorityReason": "VULNERABILITY · MINOR · Effort 30min"
+    },
+    {
+      "issueKey": "AaKPQV3Sd-j9UU8pALqO",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/212",
+      "title": "Fix SonarQube AaKPQV3Sd-j9UU8pALqO - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3qd-j9UU8pALql",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/213",
+      "title": "Fix SonarQube AaKPQV3qd-j9UU8pALql - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV3rd-j9UU8pALqm",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/1",
+      "title": "Fix SonarQube AaKPQV3rd-j9UU8pALqm - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALto",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/3",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALto - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQV-Sd-j9UU8pALtp",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/4",
+      "title": "Fix SonarQube AaKPQV-Sd-j9UU8pALtp - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVrcd-j9UU8pALo9",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/6",
+      "title": "Fix SonarQube AaKPQVrcd-j9UU8pALo9 - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    },
+    {
+      "issueKey": "AaKPQVrcd-j9UU8pALo-",
+      "prUrl": "https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/7",
+      "title": "Fix SonarQube AaKPQVrcd-j9UU8pALo- - typescript:S9383",
+      "priorityScore": 100,
+      "priorityReason": "BUG · MAJOR · Quick win (5min)"
+    }
+  ],
+  "failures": [
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALrB",
+      "error": "Tirion exited without modifying any files."
+    },
+    {
+      "issueKey": "AaKPQV2Hd-j9UU8pALp-",
+      "error": "File frontend/src/assets/i18n/tlh_AA.json exceeds 500 lines for direct fallback edit."
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq2",
+      "error": "Fallback provider truncated file (305 -> 130 lines)."
+    },
+    {
+      "issueKey": "AaKPQV4Jd-j9UU8pALq0",
+      "error": "Fallback provider truncated file (305 -> 130 lines)."
+    },
+    {
+      "issueKey": "AaKPQV_dd-j9UU8pALt8",
+      "error": "File server.ts exceeds 500 lines for direct fallback edit."
+    },
+    {
+      "issueKey": "AaKPQV3Pd-j9UU8pALqN",
+      "error": "Fallback provider truncated file (291 -> 118 lines)."
+    },
+    {
+      "issueKey": "AaKPQV3jd-j9UU8pALqi",
+      "error": "Fallback provider truncated file (291 -> 121 lines)."
+    },
+    {
+      "issueKey": "AaKPQV_Qd-j9UU8pALt2",
+      "error": "Fallback provider truncated file (294 -> 118 lines)."
+    },
+    {
+      "issueKey": "AaKPQV45d-j9UU8pALrG",
+      "error": "File data/datacreator.ts exceeds 500 lines for direct fallback edit."
+    },
+    {
+      "issueKey": "AaKPQV45d-j9UU8pALrH",
+      "error": "File data/datacreator.ts exceeds 500 lines for direct fallback edit."
+    }
+  ],
+  "totalScanned": 328,
+  "startTime": "2026-12-23T00:10:00.000Z"
+}

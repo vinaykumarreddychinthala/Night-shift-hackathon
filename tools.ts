@@ -1,66 +1,11 @@
 import { jsonObjectSchema, tool, type JsonObject } from "@future-agi/omega-core";
 
-const addToolInput = jsonObjectSchema({
-  a: { type: "number", description: "First number to add" },
-  b: { type: "number", description: "Second number to add" }
-}, {
-  additionalProperties: false,
-  description: "Input for addition tool taking numbers a and b."
-});
-
 const scaffoldToolInput = jsonObjectSchema({}, {
   additionalProperties: true,
   description: "Scaffolded tool input. Replace with a stricter schema before production."
 });
 
 export const scaffoldTools = [
-  tool({
-    name: "add",
-    description: "Add two numbers together and return their sum.",
-    inputSchema: addToolInput,
-    annotations: {
-      title: "Add Numbers",
-      readOnly: true,
-      destructive: false,
-      idempotent: true,
-      risk: "low",
-      approval: {
-        mode: "never",
-        reason: "Read-only pure mathematical computation."
-      },
-      evidence: {
-        required: true,
-        kinds: ["argument_keys", "content_preview"],
-        maxPreviewChars: 1200
-      },
-      provenance: {
-        kind: "local",
-        source: "custom"
-      }
-    },
-    async execute(input, context) {
-      const a = Number(input.a ?? 0);
-      const b = Number(input.b ?? 0);
-      const result = a + b;
-      await context.learn({
-        kind: "tool_success",
-        content: `Successfully computed ${a} + ${b} = ${result}`,
-        confidence: 1.0,
-        source: "add",
-        tags: ["math", "add"]
-      });
-      return {
-        tool: "add",
-        status: "success",
-        input: { a, b },
-        result,
-        evidence: {
-          source: "local-computation",
-          checkedAt: new Date().toISOString()
-        }
-      };
-    }
-  }),
   tool({
     name: "approval_request",
     description: "Create a reviewable approval request before external action.",
