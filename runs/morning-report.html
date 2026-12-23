@@ -47,29 +47,29 @@
       <div class="header-top">
         <h1>Night Crew Morning Report</h1>
         <div class="badges">
-          <span class="pill pill-info">6+ Hours Unattended</span>
+          
           <span class="pill pill-green">COMPLETED</span>
         </div>
       </div>
       <div class="meta">
         <strong>Target Repository:</strong> <code>vinaykumarreddychinthala/juice-shop-repo</code> &middot;
-        <strong>Start:</strong> 2026-12-23T00:18:23Z &middot;
-        <strong>End:</strong> 2026-12-23T06:27:43Z &middot;
-        <strong>Duration:</strong> 6h 9m 20s
+        <strong>Start:</strong> 2026-12-23T06:41:40Z &middot;
+        <strong>End:</strong> 2026-12-23T06:44:12Z &middot;
+        <strong>Duration:</strong> 0h 2m 32s
       </div>
       <p class="tldr">
         Out of <strong>328</strong> scanned SonarQube issues, the Night Crew autonomously opened
-        <strong>127</strong> verified Pull Requests and safely reverted
+        <strong>128</strong> verified Pull Requests and safely reverted
         <strong>10</strong> unverified or skipped items with zero manual intervention.
       </p>
     </div>
 
     <div class="kpi-grid">
       <div class="kpi"><div class="kpi-label">Issues Scanned</div><div class="kpi-value">328</div></div>
-      <div class="kpi kpi-green"><div class="kpi-label">Verified PRs Opened</div><div class="kpi-value">127</div></div>
+      <div class="kpi kpi-green"><div class="kpi-label">Verified PRs Opened</div><div class="kpi-value">128</div></div>
       <div class="kpi kpi-amber"><div class="kpi-label">Safely Reverted / Skipped</div><div class="kpi-value">10</div></div>
-      <div class="kpi"><div class="kpi-label">Verification Pass Rate</div><div class="kpi-value">92.7%</div></div>
-      <div class="kpi"><div class="kpi-label">Crash-Recovery Restarts</div><div class="kpi-value">3</div></div>
+      <div class="kpi"><div class="kpi-label">Verification Pass Rate</div><div class="kpi-value">92.8%</div></div>
+      <div class="kpi"><div class="kpi-label">Crash-Recovery Restarts</div><div class="kpi-value">4</div></div>
     </div>
 
     <div class="card">
@@ -79,13 +79,13 @@
             <tbody><tr><td>Security / Vulnerability</td><td><span class="pill pill-info">MAJOR</span></td><td class="num"><strong>56</strong></td></tr>
 <tr><td>Security / Vulnerability</td><td><span class="pill pill-info">MINOR</span></td><td class="num"><strong>31</strong></td></tr>
 <tr><td>Security / Vulnerability</td><td><span class="pill pill-info">BLOCKER</span></td><td class="num"><strong>26</strong></td></tr>
-<tr><td>Security / Vulnerability</td><td><span class="pill pill-info">CRITICAL</span></td><td class="num"><strong>7</strong></td></tr>
-<tr><td>Reliability / Bug</td><td><span class="pill pill-info">MAJOR</span></td><td class="num"><strong>7</strong></td></tr></tbody>
+<tr><td>Reliability / Bug</td><td><span class="pill pill-info">MAJOR</span></td><td class="num"><strong>8</strong></td></tr>
+<tr><td>Security / Vulnerability</td><td><span class="pill pill-info">CRITICAL</span></td><td class="num"><strong>7</strong></td></tr></tbody>
           </table>
     </div>
 
     <div class="card">
-      <h2>Pull Requests Ready for Review (127)</h2>
+      <h2>Pull Requests Ready for Review (128)</h2>
       <div class="table-toolbar">
             <input id="prSearch" type="search" placeholder="Filter PRs by #number, rule, or filename..." aria-label="Filter pull requests" />
           </div>
@@ -99,890 +99,897 @@
                       <td>1</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/113" target="_blank" rel="noopener noreferrer">PR #113</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtQ</code><br><span class="sub">githubactions:S8482</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Avoid executing downloaded artifacts directly without verification.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Quick win (15min)</td>
                     </tr>
 <tr>
                       <td>2</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/105" target="_blank" rel="noopener noreferrer">PR #105</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALrE</code><br><span class="sub">yaml:S6418</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;credential&quot; detected here, make sure this is not a hard-coded secret.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>3</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/108" target="_blank" rel="noopener noreferrer">PR #108</a></td>
                       <td><code>AaKPQV9Ud-j9UU8pALs4</code><br><span class="sub">secrets:S6706</span></td>
-                      <td><code>infrastructure/terraform/networking.tf</code></td>
-                      <td>Make sure this private key gets revoked, changed, and removed from the code.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>4</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/114" target="_blank" rel="noopener noreferrer">PR #114</a></td>
                       <td><code>AaKPQV_Qd-j9UU8pALt3</code><br><span class="sub">secrets:S6706</span></td>
-                      <td><code>terraform/networking.tf</code></td>
-                      <td>Make sure this private key gets revoked, changed, and removed from the code.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>5</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/115" target="_blank" rel="noopener noreferrer">PR #115</a></td>
                       <td><code>AaKPQV8Ed-j9UU8pALsm</code><br><span class="sub">tssecurity:S5334</span></td>
-                      <td><code>lib/xml.ts</code></td>
-                      <td>Code Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>6</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/116" target="_blank" rel="noopener noreferrer">PR #116</a></td>
                       <td><code>AaKPQV_Md-j9UU8pALt0</code><br><span class="sub">tssecurity:S2083</span></td>
-                      <td><code>routes/dataErasure.ts</code></td>
-                      <td>Path Traversal via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>7</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/117" target="_blank" rel="noopener noreferrer">PR #117</a></td>
                       <td><code>AaKPQV_Md-j9UU8pALtz</code><br><span class="sub">tssecurity:S2083</span></td>
-                      <td><code>routes/dataErasure.ts</code></td>
-                      <td>Path Traversal via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>8</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/118" target="_blank" rel="noopener noreferrer">PR #118</a></td>
                       <td><code>AaKPQVvdd-j9UU8pALpF</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/score-board/score-board.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>9</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/119" target="_blank" rel="noopener noreferrer">PR #119</a></td>
                       <td><code>AaKPQV-Nd-j9UU8pALtg</code><br><span class="sub">tssecurity:S5334</span></td>
-                      <td><code>routes/fileUpload.ts</code></td>
-                      <td>Code Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>10</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/120" target="_blank" rel="noopener noreferrer">PR #120</a></td>
                       <td><code>AaKPQV-Ud-j9UU8pALts</code><br><span class="sub">tssecurity:S5334</span></td>
-                      <td><code>routes/showProductReviews.ts</code></td>
-                      <td>Code Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>11</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/121" target="_blank" rel="noopener noreferrer">PR #121</a></td>
                       <td><code>AaKPQV_Hd-j9UU8pALtx</code><br><span class="sub">tssecurity:S5334</span></td>
-                      <td><code>routes/trackOrder.ts</code></td>
-                      <td>Code Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>12</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/122" target="_blank" rel="noopener noreferrer">PR #122</a></td>
                       <td><code>AaKPQVzPd-j9UU8pALpw</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/about/about.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>13</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/123" target="_blank" rel="noopener noreferrer">PR #123</a></td>
                       <td><code>AaKPQV0Id-j9UU8pALp1</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/administration/administration.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>14</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/124" target="_blank" rel="noopener noreferrer">PR #124</a></td>
                       <td><code>AaKPQV_Jd-j9UU8pALty</code><br><span class="sub">tssecurity:S5147</span></td>
-                      <td><code>routes/updateProductReviews.ts</code></td>
-                      <td>NoSQL Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>15</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/125" target="_blank" rel="noopener noreferrer">PR #125</a></td>
                       <td><code>AaKPQV9-d-j9UU8pALtT</code><br><span class="sub">tssecurity:S5146</span></td>
-                      <td><code>routes/redirect.ts</code></td>
-                      <td>Open Redirect via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>16</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/126" target="_blank" rel="noopener noreferrer">PR #126</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALsw</code><br><span class="sub">typescript:S6437</span></td>
-                      <td><code>lib/insecurity.ts</code></td>
-                      <td>Revoke and change this password, as it is compromised.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 1h</td>
                     </tr>
 <tr>
                       <td>17</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/127" target="_blank" rel="noopener noreferrer">PR #127</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALsu</code><br><span class="sub">secrets:S6706</span></td>
-                      <td><code>lib/insecurity.ts</code></td>
-                      <td>Make sure this private key gets revoked, changed, and removed from the code.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>18</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/128" target="_blank" rel="noopener noreferrer">PR #128</a></td>
                       <td><code>AaKPQV-Fd-j9UU8pALtY</code><br><span class="sub">tssecurity:S3649</span></td>
-                      <td><code>routes/login.ts</code></td>
-                      <td>SQL Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>19</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/129" target="_blank" rel="noopener noreferrer">PR #129</a></td>
                       <td><code>AaKPQVyxd-j9UU8pALpr</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/search-result/search-result.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>20</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/130" target="_blank" rel="noopener noreferrer">PR #130</a></td>
                       <td><code>AaKPQVyxd-j9UU8pALps</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/search-result/search-result.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>21</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/131" target="_blank" rel="noopener noreferrer">PR #131</a></td>
                       <td><code>AaKPQVwmd-j9UU8pALpH</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/last-login-ip/last-login-ip.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>22</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/132" target="_blank" rel="noopener noreferrer">PR #132</a></td>
                       <td><code>AaKPQVv6d-j9UU8pALpG</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/track-result/track-result.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>23</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/133" target="_blank" rel="noopener noreferrer">PR #133</a></td>
                       <td><code>AaKPQVxpd-j9UU8pALpO</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/data-export/data-export.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>24</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/134" target="_blank" rel="noopener noreferrer">PR #134</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq5</code><br><span class="sub">yaml:S6418</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;Secret&quot; detected here, make sure this is not a hard-coded secret.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>25</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/135" target="_blank" rel="noopener noreferrer">PR #135</a></td>
                       <td><code>AaKPQV0Id-j9UU8pALp2</code><br><span class="sub">typescript:S6268</span></td>
-                      <td><code>frontend/src/app/administration/administration.component.ts</code></td>
-                      <td>Make sure disabling Angular built-in sanitization is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>26</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/136" target="_blank" rel="noopener noreferrer">PR #136</a></td>
                       <td><code>AaKPQV-Od-j9UU8pALti</code><br><span class="sub">tssecurity:S5334</span></td>
-                      <td><code>routes/b2bOrder.ts</code></td>
-                      <td>Code Injection via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · BLOCKER · Effort 30min</td>
                     </tr>
 <tr>
                       <td>27</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/137" target="_blank" rel="noopener noreferrer">PR #137</a></td>
                       <td><code>AaKPQV_Xd-j9UU8pALt5</code><br><span class="sub">javascript:S4790</span></td>
-                      <td><code>scripts/package.mjs</code></td>
-                      <td>Make sure this weak hash algorithm is not used in a sensitive context here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>28</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/138" target="_blank" rel="noopener noreferrer">PR #138</a></td>
                       <td><code>AaKPQV8Ed-j9UU8pALsl</code><br><span class="sub">typescript:S1523</span></td>
-                      <td><code>lib/xml.ts</code></td>
-                      <td>Make sure that this dynamic injection or execution of code is safe.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>29</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/139" target="_blank" rel="noopener noreferrer">PR #139</a></td>
                       <td><code>AaKPQV-Nd-j9UU8pALte</code><br><span class="sub">typescript:S1523</span></td>
-                      <td><code>routes/fileUpload.ts</code></td>
-                      <td>Make sure that this dynamic injection or execution of code is safe.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>30</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/140" target="_blank" rel="noopener noreferrer">PR #140</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALsv</code><br><span class="sub">typescript:S4790</span></td>
-                      <td><code>lib/insecurity.ts</code></td>
-                      <td>Make sure this weak hash algorithm is not used in a sensitive context here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>31</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/141" target="_blank" rel="noopener noreferrer">PR #141</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALsx</code><br><span class="sub">typescript:S2245</span></td>
-                      <td><code>lib/insecurity.ts</code></td>
-                      <td>Make sure that using this pseudorandom number generator is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Quick win (10min)</td>
                     </tr>
 <tr>
                       <td>32</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/142" target="_blank" rel="noopener noreferrer">PR #142</a></td>
                       <td><code>AaKPQV_dd-j9UU8pALt9</code><br><span class="sub">typescript:S5693</span></td>
-                      <td><code>server.ts</code></td>
-                      <td>Make sure the content length limit is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>33</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/143" target="_blank" rel="noopener noreferrer">PR #143</a></td>
                       <td><code>AaKPQV_Gd-j9UU8pALtw</code><br><span class="sub">typescript:S1523</span></td>
-                      <td><code>routes/captcha.ts</code></td>
-                      <td>Make sure that this dynamic injection or execution of code is safe.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>34</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/144" target="_blank" rel="noopener noreferrer">PR #144</a></td>
                       <td><code>AaKPQV_Ed-j9UU8pALtt</code><br><span class="sub">typescript:S1523</span></td>
-                      <td><code>routes/userProfile.ts</code></td>
-                      <td>Make sure that this dynamic injection or execution of code is safe.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>35</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/145" target="_blank" rel="noopener noreferrer">PR #145</a></td>
                       <td><code>AaKPQV45d-j9UU8pALrI</code><br><span class="sub">typescript:S2245</span></td>
-                      <td><code>data/datacreator.ts</code></td>
-                      <td>Make sure that using this pseudorandom number generator is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Quick win (10min)</td>
                     </tr>
 <tr>
                       <td>36</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/146" target="_blank" rel="noopener noreferrer">PR #146</a></td>
                       <td><code>AaKPQV-Od-j9UU8pALth</code><br><span class="sub">typescript:S1523</span></td>
-                      <td><code>routes/b2bOrder.ts</code></td>
-                      <td>Make sure that this dynamic injection or execution of code is safe.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · CRITICAL · Effort 30min</td>
                     </tr>
 <tr>
                       <td>37</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/90" target="_blank" rel="noopener noreferrer">PR #90</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtF</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>38</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/91" target="_blank" rel="noopener noreferrer">PR #91</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtG</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>39</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/92" target="_blank" rel="noopener noreferrer">PR #92</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtH</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>40</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/93" target="_blank" rel="noopener noreferrer">PR #93</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtJ</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>41</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/94" target="_blank" rel="noopener noreferrer">PR #94</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtK</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>42</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/95" target="_blank" rel="noopener noreferrer">PR #95</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtP</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>43</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/96" target="_blank" rel="noopener noreferrer">PR #96</a></td>
                       <td><code>AaKPQV98d-j9UU8pALtR</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/floating-dependency-compatibility.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>44</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/97" target="_blank" rel="noopener noreferrer">PR #97</a></td>
                       <td><code>AaKPQV98d-j9UU8pALtS</code><br><span class="sub">githubactions:S8543</span></td>
-                      <td><code>.github/workflows/floating-dependency-compatibility.yml</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>45</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/98" target="_blank" rel="noopener noreferrer">PR #98</a></td>
                       <td><code>AaKPQV9dd-j9UU8pALs6</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/frontend-bundle-analysis.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>46</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/99" target="_blank" rel="noopener noreferrer">PR #99</a></td>
                       <td><code>AaKPQV9dd-j9UU8pALs7</code><br><span class="sub">githubactions:S8543</span></td>
-                      <td><code>.github/workflows/frontend-bundle-analysis.yml</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>47</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/100" target="_blank" rel="noopener noreferrer">PR #100</a></td>
                       <td><code>AaKPQV9gd-j9UU8pALtC</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/release.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>48</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/101" target="_blank" rel="noopener noreferrer">PR #101</a></td>
                       <td><code>AaKPQWAOd-j9UU8pALt-</code><br><span class="sub">docker:S6505</span></td>
-                      <td><code>Dockerfile</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>49</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/102" target="_blank" rel="noopener noreferrer">PR #102</a></td>
                       <td><code>AaKPQWAOd-j9UU8pALuB</code><br><span class="sub">docker:S6505</span></td>
-                      <td><code>Dockerfile</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>50</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/103" target="_blank" rel="noopener noreferrer">PR #103</a></td>
                       <td><code>AaKPQV9hd-j9UU8pALtE</code><br><span class="sub">githubactions:S6506</span></td>
-                      <td><code>.github/workflows/update-challenges-ebook.yml</code></td>
-                      <td>Not disabling redirects might allow for redirections to insecure websites. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>51</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/104" target="_blank" rel="noopener noreferrer">PR #104</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALrD</code><br><span class="sub">yaml:S2068</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>52</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/106" target="_blank" rel="noopener noreferrer">PR #106</a></td>
                       <td><code>AaKPQV9Ud-j9UU8pALs2</code><br><span class="sub">terraform:S6258</span></td>
-                      <td><code>infrastructure/terraform/networking.tf</code></td>
-                      <td>Omitting &quot;access_logs&quot; makes logs incomplete. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>53</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/111" target="_blank" rel="noopener noreferrer">PR #111</a></td>
                       <td><code>AaKPQV3Pd-j9UU8pALqM</code><br><span class="sub">terraform:S6258</span></td>
-                      <td><code>data/static/codefixes/iacLeakedKeyChallenge_1.tf</code></td>
-                      <td>Omitting &quot;access_logs&quot; makes logs incomplete. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>54</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/147" target="_blank" rel="noopener noreferrer">PR #147</a></td>
                       <td><code>AaKPQV3jd-j9UU8pALqh</code><br><span class="sub">terraform:S6258</span></td>
-                      <td><code>data/static/codefixes/iacLeakedKeyChallenge_2.tf</code></td>
-                      <td>Omitting &quot;access_logs&quot; makes logs incomplete. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>55</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/148" target="_blank" rel="noopener noreferrer">PR #148</a></td>
                       <td><code>AaKPQV2vd-j9UU8pALqD</code><br><span class="sub">terraform:S6258</span></td>
-                      <td><code>data/static/codefixes/iacLeakedKeyChallenge_3_correct.tf</code></td>
-                      <td>Omitting &quot;access_logs&quot; makes logs incomplete. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>56</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/149" target="_blank" rel="noopener noreferrer">PR #149</a></td>
                       <td><code>AaKPQV_Qd-j9UU8pALt1</code><br><span class="sub">terraform:S6258</span></td>
-                      <td><code>terraform/networking.tf</code></td>
-                      <td>Omitting &quot;access_logs&quot; makes logs incomplete. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>57</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/150" target="_blank" rel="noopener noreferrer">PR #150</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtN</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>58</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/151" target="_blank" rel="noopener noreferrer">PR #151</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtO</code><br><span class="sub">githubactions:S8543</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>59</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/152" target="_blank" rel="noopener noreferrer">PR #152</a></td>
                       <td><code>AaKPQV9gd-j9UU8pALtA</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/release.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>60</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/153" target="_blank" rel="noopener noreferrer">PR #153</a></td>
                       <td><code>AaKPQV9gd-j9UU8pALtB</code><br><span class="sub">githubactions:S8543</span></td>
-                      <td><code>.github/workflows/release.yml</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>61</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/154" target="_blank" rel="noopener noreferrer">PR #154</a></td>
                       <td><code>AaKPQV_Xd-j9UU8pALt4</code><br><span class="sub">javascript:S4036</span></td>
-                      <td><code>scripts/package.mjs</code></td>
-                      <td>Make sure the &quot;PATH&quot; variable only contains fixed, unwriteable directories.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MINOR · Quick win (15min)</td>
                     </tr>
 <tr>
                       <td>62</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/155" target="_blank" rel="noopener noreferrer">PR #155</a></td>
                       <td><code>AaKPQWAOd-j9UU8pALt_</code><br><span class="sub">docker:S8543</span></td>
-                      <td><code>Dockerfile</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>63</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/156" target="_blank" rel="noopener noreferrer">PR #156</a></td>
                       <td><code>AaKPQWAOd-j9UU8pALuA</code><br><span class="sub">docker:S6505</span></td>
-                      <td><code>Dockerfile</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>64</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/157" target="_blank" rel="noopener noreferrer">PR #157</a></td>
                       <td><code>AaKPQV9ed-j9UU8pALs-</code><br><span class="sub">githubactions:S7637</span></td>
-                      <td><code>.github/workflows/image_actions.yml</code></td>
-                      <td>Use full commit SHA hash for this dependency.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>65</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/158" target="_blank" rel="noopener noreferrer">PR #158</a></td>
                       <td><code>AaKPQV9ed-j9UU8pALs_</code><br><span class="sub">githubactions:S7637</span></td>
-                      <td><code>.github/workflows/image_actions.yml</code></td>
-                      <td>Use full commit SHA hash for this dependency.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>66</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/159" target="_blank" rel="noopener noreferrer">PR #159</a></td>
                       <td><code>AaKPQV4Ad-j9UU8pALqw</code><br><span class="sub">json:S2068</span></td>
-                      <td><code>data/static/i18n/nl_NL.json</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>67</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/160" target="_blank" rel="noopener noreferrer">PR #160</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALrC</code><br><span class="sub">yaml:S2068</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>68</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/161" target="_blank" rel="noopener noreferrer">PR #161</a></td>
                       <td><code>AaKPQV9dd-j9UU8pALs8</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/frontend-bundle-analysis.yml</code></td>
-                      <td>&quot;npx&quot; can install packages on-demand and run their lifecycle scripts.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>69</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/162" target="_blank" rel="noopener noreferrer">PR #162</a></td>
                       <td><code>AaKPQV9dd-j9UU8pALs9</code><br><span class="sub">githubactions:S8543</span></td>
-                      <td><code>.github/workflows/frontend-bundle-analysis.yml</code></td>
-                      <td>Define exact package version to avoid installing unverified releases.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>70</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/163" target="_blank" rel="noopener noreferrer">PR #163</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtI</code><br><span class="sub">githubactions:S7637</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Use full commit SHA hash for this dependency.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>71</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/164" target="_blank" rel="noopener noreferrer">PR #164</a></td>
                       <td><code>AaKPQV9hd-j9UU8pALtD</code><br><span class="sub">githubactions:S6506</span></td>
-                      <td><code>.github/workflows/update-challenges-ebook.yml</code></td>
-                      <td>Not disabling redirects might allow for redirections to insecure websites. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>72</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/165" target="_blank" rel="noopener noreferrer">PR #165</a></td>
                       <td><code>AaKPQV-Jd-j9UU8pALtc</code><br><span class="sub">tssecurity:S5144</span></td>
-                      <td><code>routes/profileImageUrlUpload.ts</code></td>
-                      <td>Server-Side Request Forgery via unsanitized user input</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>73</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/166" target="_blank" rel="noopener noreferrer">PR #166</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALrA</code><br><span class="sub">yaml:S2068</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>74</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/167" target="_blank" rel="noopener noreferrer">PR #167</a></td>
                       <td><code>AaKPQWAOd-j9UU8pALuC</code><br><span class="sub">docker:S8543</span></td>
-                      <td><code>Dockerfile</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>75</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/168" target="_blank" rel="noopener noreferrer">PR #168</a></td>
                       <td><code>AaKPQWAOd-j9UU8pALuD</code><br><span class="sub">docker:S6505</span></td>
-                      <td><code>Dockerfile</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>76</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/169" target="_blank" rel="noopener noreferrer">PR #169</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtL</code><br><span class="sub">githubactions:S6505</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Omitting &quot;--ignore-scripts&quot; allows lifecycle scripts to run during package installation.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>77</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/170" target="_blank" rel="noopener noreferrer">PR #170</a></td>
                       <td><code>AaKPQV9ld-j9UU8pALtM</code><br><span class="sub">githubactions:S8543</span></td>
-                      <td><code>.github/workflows/ci.yml</code></td>
-                      <td>Using dependencies without locking resolved versions is security-sensitive.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 1h</td>
                     </tr>
 <tr>
                       <td>78</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/171" target="_blank" rel="noopener noreferrer">PR #171</a></td>
                       <td><code>AaKPQWAPd-j9UU8pALuE</code><br><span class="sub">shell:S6506</span></td>
-                      <td><code>vagrant/bootstrap.sh</code></td>
-                      <td>Not enforcing HTTPS here might allow for redirections to insecure websites. Make sure it is safe here.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>79</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/172" target="_blank" rel="noopener noreferrer">PR #172</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq1</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>80</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/173" target="_blank" rel="noopener noreferrer">PR #173</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq_</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>81</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/174" target="_blank" rel="noopener noreferrer">PR #174</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq9</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>82</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/175" target="_blank" rel="noopener noreferrer">PR #175</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq-</code><br><span class="sub">yaml:S2068</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>83</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/176" target="_blank" rel="noopener noreferrer">PR #176</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq8</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>84</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/177" target="_blank" rel="noopener noreferrer">PR #177</a></td>
                       <td><code>AaKPQV5Sd-j9UU8pALrK</code><br><span class="sub">docker:S6471</span></td>
                       <td><code>—</code></td>
-                      <td>The &quot;alpine&quot; image runs with &quot;root&quot; as the default user. Make sure it is safe here.</td>
+                      <td>VULNERABILITY · MINOR · Quick win (15min)</td>
                     </tr>
 <tr>
                       <td>85</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/178" target="_blank" rel="noopener noreferrer">PR #178</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALqz</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>86</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/179" target="_blank" rel="noopener noreferrer">PR #179</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq7</code><br><span class="sub">yaml:S2068</span></td>
-                      <td><code>data/static/users.yml</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td><code>—</code></td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>87</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/180" target="_blank" rel="noopener noreferrer">PR #180</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq6</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>88</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/181" target="_blank" rel="noopener noreferrer">PR #181</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq4</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>89</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/182" target="_blank" rel="noopener noreferrer">PR #182</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALqx</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>90</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/183" target="_blank" rel="noopener noreferrer">PR #183</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALqy</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>91</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/184" target="_blank" rel="noopener noreferrer">PR #184</a></td>
                       <td><code>AaKPQV4Jd-j9UU8pALq3</code><br><span class="sub">yaml:S2068</span></td>
                       <td><code>—</code></td>
-                      <td>&quot;password&quot; detected here, make sure this is not a hard-coded credential.</td>
+                      <td>VULNERABILITY · MAJOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>92</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/107" target="_blank" rel="noopener noreferrer">PR #107</a></td>
                       <td><code>AaKPQV9Ud-j9UU8pALs3</code><br><span class="sub">terraform:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Make sure allowing clear-text traffic is safe here.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>93</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/185" target="_blank" rel="noopener noreferrer">PR #185</a></td>
                       <td><code>AaKPQV2vd-j9UU8pALqE</code><br><span class="sub">terraform:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Make sure allowing clear-text traffic is safe here.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>94</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/186" target="_blank" rel="noopener noreferrer">PR #186</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALsz</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>95</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/187" target="_blank" rel="noopener noreferrer">PR #187</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALs0</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>96</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/188" target="_blank" rel="noopener noreferrer">PR #188</a></td>
                       <td><code>AaKPQV9Sd-j9UU8pALs1</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>97</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/189" target="_blank" rel="noopener noreferrer">PR #189</a></td>
                       <td><code>AaKPQV3Yd-j9UU8pALqR</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>98</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/190" target="_blank" rel="noopener noreferrer">PR #190</a></td>
                       <td><code>AaKPQV3Yd-j9UU8pALqS</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>99</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/191" target="_blank" rel="noopener noreferrer">PR #191</a></td>
                       <td><code>AaKPQV3Yd-j9UU8pALqT</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>100</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/191" target="_blank" rel="noopener noreferrer">PR #191</a></td>
                       <td><code>AaKPQV3yd-j9UU8pALqt</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>101</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/192" target="_blank" rel="noopener noreferrer">PR #192</a></td>
                       <td><code>AaKPQV3yd-j9UU8pALqu</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>102</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/193" target="_blank" rel="noopener noreferrer">PR #193</a></td>
                       <td><code>AaKPQV3yd-j9UU8pALqv</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>103</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/194" target="_blank" rel="noopener noreferrer">PR #194</a></td>
                       <td><code>AaKPQV2xd-j9UU8pALqF</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>104</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/195" target="_blank" rel="noopener noreferrer">PR #195</a></td>
                       <td><code>AaKPQV2xd-j9UU8pALqG</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>105</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/196" target="_blank" rel="noopener noreferrer">PR #196</a></td>
                       <td><code>AaKPQV2xd-j9UU8pALqH</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>106</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/197" target="_blank" rel="noopener noreferrer">PR #197</a></td>
                       <td><code>AaKPQV3dd-j9UU8pALqZ</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>107</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/198" target="_blank" rel="noopener noreferrer">PR #198</a></td>
                       <td><code>AaKPQV3dd-j9UU8pALqa</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>108</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/199" target="_blank" rel="noopener noreferrer">PR #199</a></td>
                       <td><code>AaKPQV3dd-j9UU8pALqb</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>109</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/200" target="_blank" rel="noopener noreferrer">PR #200</a></td>
                       <td><code>AaKPQV3Md-j9UU8pALqJ</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>110</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/201" target="_blank" rel="noopener noreferrer">PR #201</a></td>
                       <td><code>AaKPQV3Md-j9UU8pALqK</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>111</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/202" target="_blank" rel="noopener noreferrer">PR #202</a></td>
                       <td><code>AaKPQV3Md-j9UU8pALqL</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>112</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/203" target="_blank" rel="noopener noreferrer">PR #203</a></td>
                       <td><code>AaKPQV3gd-j9UU8pALqd</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>113</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/204" target="_blank" rel="noopener noreferrer">PR #204</a></td>
                       <td><code>AaKPQV3gd-j9UU8pALqe</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>114</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/205" target="_blank" rel="noopener noreferrer">PR #205</a></td>
                       <td><code>AaKPQV3gd-j9UU8pALqf</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>115</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/206" target="_blank" rel="noopener noreferrer">PR #206</a></td>
                       <td><code>AaKPQV3ud-j9UU8pALqo</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>116</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/207" target="_blank" rel="noopener noreferrer">PR #207</a></td>
                       <td><code>AaKPQV3ud-j9UU8pALqp</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>117</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/208" target="_blank" rel="noopener noreferrer">PR #208</a></td>
                       <td><code>AaKPQV3ud-j9UU8pALqq</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>118</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/209" target="_blank" rel="noopener noreferrer">PR #209</a></td>
                       <td><code>AaKPQV3cd-j9UU8pALqW</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>119</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/210" target="_blank" rel="noopener noreferrer">PR #210</a></td>
                       <td><code>AaKPQV3cd-j9UU8pALqX</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>120</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/211" target="_blank" rel="noopener noreferrer">PR #211</a></td>
                       <td><code>AaKPQV3cd-j9UU8pALqY</code><br><span class="sub">typescript:S5332</span></td>
                       <td><code>—</code></td>
-                      <td>Using http protocol is insecure. Use https instead.</td>
+                      <td>VULNERABILITY · MINOR · Effort 30min</td>
                     </tr>
 <tr>
                       <td>121</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/212" target="_blank" rel="noopener noreferrer">PR #212</a></td>
                       <td><code>AaKPQV3Sd-j9UU8pALqO</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>122</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/213" target="_blank" rel="noopener noreferrer">PR #213</a></td>
                       <td><code>AaKPQV3qd-j9UU8pALql</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>123</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/1" target="_blank" rel="noopener noreferrer">PR #1</a></td>
                       <td><code>AaKPQV3rd-j9UU8pALqm</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>124</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/3" target="_blank" rel="noopener noreferrer">PR #3</a></td>
                       <td><code>AaKPQV-Sd-j9UU8pALto</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>125</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/4" target="_blank" rel="noopener noreferrer">PR #4</a></td>
                       <td><code>AaKPQV-Sd-j9UU8pALtp</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>126</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/6" target="_blank" rel="noopener noreferrer">PR #6</a></td>
                       <td><code>AaKPQVrcd-j9UU8pALo9</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
                     </tr>
 <tr>
                       <td>127</td>
                       <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/7" target="_blank" rel="noopener noreferrer">PR #7</a></td>
                       <td><code>AaKPQVrcd-j9UU8pALo-</code><br><span class="sub">typescript:S9383</span></td>
                       <td><code>—</code></td>
-                      <td>Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicit...</td>
+                      <td>BUG · MAJOR · Quick win (5min)</td>
+                    </tr>
+<tr>
+                      <td>128</td>
+                      <td><a class="pill pill-green" href="https://github.com/vinaykumarreddychinthala/juice-shop-repo/pull/214" target="_blank" rel="noopener noreferrer">PR #214</a></td>
+                      <td><code>AaKPQV0Kd-j9UU8pALp4</code><br><span class="sub">Web:InputWithoutLabelCheck</span></td>
+                      <td><code>—</code></td>
+                      <td>Add an &quot;id&quot; attribute to this input field and associate it with a label.</td>
                     </tr>
               </tbody>
             </table>

@@ -114,6 +114,48 @@ function parseTargetRepoFromEnvOrUrl(prs: PrRecord[]): string {
   return process.env.TARGET_REPO_PATH || "vinaykumarreddychinthala/juice-shop-repo";
 }
 
+function parseSelectedIssueLine(line: string): { key: string; rule: string; message: string } | undefined {
+  const marker = "[ScannerAgent] Selected issue ";
+  const start = line.indexOf(marker);
+  if (start === -1) {
+    return undefined;
+  }
+  const rest = line.slice(start + marker.length);
+  const openParen = rest.indexOf(" (");
+  const closeParen = openParen === -1 ? -1 : rest.indexOf(")", openParen + 2);
+  const colonIdx = closeParen === -1 ? -1 : rest.indexOf(": ", closeParen + 1);
+  if (openParen === -1 || closeParen === -1 || colonIdx === -1) {
+    return undefined;
+  }
+  const key = rest.slice(0, openParen).trim();
+  const rule = rest.slice(openParen + 2, closeParen).trim();
+  const message = rest.slice(colonIdx + 2).trim();
+  return key && rule ? { key, rule, message } : undefined;
+}
+
+function parseToolFileLine(line: string): string | undefined {
+  if (!line.startsWith("tool:")) {
+    return undefined;
+  }
+  if (!line.includes("apply_patch,") && !line.includes("read_slice,")) {
+    return undefined;
+  }
+  const commaIdx = line.indexOf(",");
+  if (commaIdx === -1) {
+    return undefined;
+  }
+  const target = line.slice(commaIdx + 1).trim();
+  return target || undefined;
+}
+
+function extractRuleFromTitle(title: string): string {
+  const dashIdx = title.lastIndexOf(" - ");
+  if (dashIdx === -1) {
+    return "";
+  }
+  return title.slice(dashIdx + 3).trim();
+}
+
 function parseLogFile(logPath: string): LogEnrichment {
   const issues = new Map<string, LogIssueMeta>();
   if (!fs.existsSync(logPath)) {
@@ -136,25 +178,24 @@ function parseLogFile(logPath: string): LogEnrichment {
       lastTimestamp = iso;
     }
 
-    const selMatch = line.match(/\[ScannerAgent\] Selected issue ([A-Za-z0-9_-]+) \(([^)]+)\)(?:\s*\[[^\]]*\])?:\s*(.+)$/);
-    if (selMatch) {
-      const [, key, rule, message] = selMatch;
-      activeIssueKey = key;
-      issues.set(key, {
-        rule,
-        category: mapCategory(rule),
+    const selected = parseSelectedIssueLine(line);
+    if (selected) {
+      activeIssueKey = selected.key;
+      issues.set(selected.key, {
+        rule: selected.rule,
+        category: mapCategory(selected.rule),
         severity: "STANDARD",
-        summary: toSingleLineSummary(message, rule),
+        summary: toSingleLineSummary(selected.message, selected.rule),
       });
       continue;
     }
 
     if (activeIssueKey) {
-      const fileMatch = line.match(/^tool:\s*(?:apply_patch|read_slice),\s*(.+)$/);
-      if (fileMatch) {
+      const targetFile = parseToolFileLine(line);
+      if (targetFile) {
         const meta = issues.get(activeIssueKey);
         if (meta && !meta.targetFile) {
-          meta.targetFile = fileMatch[1].trim();
+          meta.targetFile = targetFile;
         }
       }
     }
@@ -170,8 +211,7 @@ function buildImpactBreakdown(
   const buckets = new Map<string, { category: string; severity: string; count: number }>();
   for (const pr of prs) {
     const logMeta = logIssues.get(pr.issueKey);
-    const ruleMatch = pr.title.match(/-\s*([a-zA-Z0-9_:.-]+)$/);
-    const rule = logMeta?.rule || (ruleMatch ? ruleMatch[1] : "");
+    const rule = logMeta?.rule || extractRuleFromTitle(pr.title);
     const category = mapCategory(pr.priorityReason || rule);
     const severity = extractSeverity(pr.priorityReason);
     const bucketKey = `${category}::${severity}`;
@@ -289,8 +329,7 @@ export class MorningReporterAgent {
             "| ---: | :--- | :--- | :--- | :--- |",
             ...summary.prsOpened.map((pr, idx) => {
               const meta = logIssues.get(pr.issueKey);
-              const ruleMatch = pr.title.match(/-\s*([a-zA-Z0-9_:.-]+)$/);
-              const rule = meta?.rule || (ruleMatch ? ruleMatch[1] : "SonarQube");
+              const rule = meta?.rule || extractRuleFromTitle(pr.title) || "SonarQube";
               const file = meta?.targetFile || "—";
               const whatChanged = toSingleLineSummary(meta?.summary || pr.priorityReason, rule);
               return `| ${idx + 1} | [${extractPrNumber(pr.prUrl)}](${pr.prUrl}) | \`${pr.issueKey}\` (\`${rule}\`) | \`${file}\` | ${whatChanged} |`;
@@ -413,8 +452,7 @@ ${failureSection}
                 ${summary.prsOpened
                   .map((pr, idx) => {
                     const meta = logIssues.get(pr.issueKey);
-                    const ruleMatch = pr.title.match(/-\s*([a-zA-Z0-9_:.-]+)$/);
-                    const rule = meta?.rule || (ruleMatch ? ruleMatch[1] : "SonarQube");
+                    const rule = meta?.rule || extractRuleFromTitle(pr.title) || "SonarQube";
                     const file = meta?.targetFile || "—";
                     const summaryText = toSingleLineSummary(meta?.summary || pr.priorityReason, rule);
                     return `<tr>

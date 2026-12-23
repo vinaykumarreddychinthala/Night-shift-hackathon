@@ -39,6 +39,14 @@ function extractFailureReason(output: string, status: number | null): string {
   return `Tirion exited with non-zero status ${status}`;
 }
 
+function trimTrailingSlashes(url: string): string {
+  let end = url.length;
+  while (end > 0 && url[end - 1] === "/") {
+    end--;
+  }
+  return url.slice(0, end);
+}
+
 function extractCodeBlock(content: string): string {
   const fenced = content.match(/```[a-zA-Z0-9_-]*\r?\n([\s\S]*?)```/);
   return fenced ? fenced[1] : content;
@@ -136,7 +144,7 @@ export class FixerAgent {
     }
 
     try {
-      const endpoint = `${baseUrl.replace(/\/+$/, "")}/chat/completions`;
+      const endpoint = `${trimTrailingSlashes(baseUrl)}/chat/completions`;
       const response = await fetch(endpoint, {
         method: "POST",
         headers,

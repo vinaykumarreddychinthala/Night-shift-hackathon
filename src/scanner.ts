@@ -32,16 +32,26 @@ const SEVERITY_WEIGHTS: Record<string, number> = {
   INFO: 5,
 };
 
+function extractUnitNumber(effort: string, suffix: string): number {
+  const idx = effort.indexOf(suffix);
+  if (idx <= 0) {
+    return 0;
+  }
+  let start = idx - 1;
+  while (start >= 0 && effort[start] >= "0" && effort[start] <= "9") {
+    start--;
+  }
+  const numStr = effort.slice(start + 1, idx);
+  return numStr ? Number.parseInt(numStr, 10) : 0;
+}
+
 function parseEffortMinutes(effort?: string): number | undefined {
   if (!effort) {
     return undefined;
   }
-  const dayMatch = effort.match(/(\d+)d/);
-  const hourMatch = effort.match(/(\d+)h/);
-  const minMatch = effort.match(/(\d+)min/);
-  const days = dayMatch ? Number.parseInt(dayMatch[1], 10) : 0;
-  const hours = hourMatch ? Number.parseInt(hourMatch[1], 10) : 0;
-  const mins = minMatch ? Number.parseInt(minMatch[1], 10) : 0;
+  const days = extractUnitNumber(effort, "d");
+  const hours = extractUnitNumber(effort, "h");
+  const mins = extractUnitNumber(effort, "min");
   const total = days * 8 * 60 + hours * 60 + mins;
   return total > 0 ? total : undefined;
 }
@@ -183,7 +193,10 @@ export class ScannerAgent {
     apiKey: string
   ): Promise<Map<string, { rank: number; reason: string }>> {
     const result = new Map<string, { rank: number; reason: string }>();
-    const baseUrl = (process.env.OMEGA_MODEL_BASE_URL || "https://api.openai.com/v1").replace(/\/+$/, "");
+    let baseUrl = process.env.OMEGA_MODEL_BASE_URL || "https://api.openai.com/v1";
+    while (baseUrl.endsWith("/")) {
+      baseUrl = baseUrl.slice(0, -1);
+    }
 
     const compactIssues = topIssues.map((i) => ({
       key: i.key,
@@ -225,12 +238,13 @@ export class ScannerAgent {
         choices?: { message?: { content?: string } }[];
       };
       const raw = payload.choices?.[0]?.message?.content || "";
-      const jsonMatch = raw.match(/\[[\s\S]*\]/);
-      if (!jsonMatch) {
+      const startIdx = raw.indexOf("[");
+      const endIdx = raw.lastIndexOf("]");
+      if (startIdx === -1 || endIdx <= startIdx) {
         return result;
       }
 
-      const parsed = JSON.parse(jsonMatch[0]) as { key?: string; priorityReason?: string }[];
+      const parsed = JSON.parse(raw.slice(startIdx, endIdx + 1)) as { key?: string; priorityReason?: string }[];
       parsed.forEach((item, idx) => {
         if (item.key && item.priorityReason) {
           result.set(item.key, { rank: idx, reason: item.priorityReason.slice(0, 120) });
